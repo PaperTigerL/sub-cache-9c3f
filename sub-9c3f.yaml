@@ -1,23 +1,8 @@
 {
  "proxies": [
   {
-   "name": "vmess-2085534634",
-   "type": "vmess",
-   "server": "0:0:0:0:0:ffff:8d0b:9561",
-   "port": 666,
-   "uuid": "rootface",
-   "alterId": 0,
-   "cipher": "auto",
-   "udp": true,
-   "network": "ws",
-   "ws-opts": {
-    "path": "/tg@rootface",
-    "headers": {}
-   }
-  },
-  {
-   "name": "🇮🇹_意大利_ITA_3",
-   "server": "202.50.253.81",
+   "name": "新西兰+V2CROSS.COM",
+   "server": "202.50.253.36",
    "port": 19999,
    "udp": true,
    "type": "ss",
@@ -25,7 +10,7 @@
    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   },
   {
-   "name": "DE_SS-08_free-nodes",
+   "name": "未知_SS-11_free-nodes",
    "server": "202.50.253.27",
    "port": 19999,
    "udp": true,
@@ -34,16 +19,7 @@
    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   },
   {
-   "name": "DE_SS-13_free-nodes",
-   "server": "202.50.253.81",
-   "port": 19999,
-   "udp": true,
-   "type": "ss",
-   "cipher": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  },
-  {
-   "name": "新西兰+V2CROSS.COM",
+   "name": "DE_SS-41_free-nodes",
    "server": "202.50.253.45",
    "port": 19999,
    "udp": true,
@@ -52,7 +28,97 @@
    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   },
   {
-   "name": "🇮🇹_意大利_ITA_1",
+   "name": "DE_SS-45_free-nodes",
+   "server": "202.50.253.63",
+   "port": 19999,
+   "udp": true,
+   "type": "ss",
+   "cipher": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "name": "DE_SS-49_free-nodes",
+   "server": "202.50.253.81",
+   "port": 19999,
+   "udp": true,
+   "type": "ss",
+   "cipher": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "name": "新西兰+V2CROSS.COM-1",
+   "server": "202.50.253.45",
+   "port": 19999,
+   "udp": true,
+   "type": "ss",
+   "cipher": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "name": "DE_SS-48_free-nodes",
+   "server": "202.50.253.99",
+   "port": 19999,
+   "udp": true,
+   "type": "ss",
+   "cipher": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "name": "DE_SS-46_free-nodes",
+   "server": "202.50.253.54",
+   "port": 19999,
+   "udp": true,
+   "type": "ss",
+   "cipher": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "name": "DE_SS-42_free-nodes",
+   "server": "202.50.253.36",
+   "port": 19999,
+   "udp": true,
+   "type": "ss",
+   "cipher": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "name": "未知_SS-03_free-nodes",
+   "server": "202.50.253.54",
+   "port": 19999,
+   "udp": true,
+   "type": "ss",
+   "cipher": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "name": "未知_SS-13_free-nodes",
+   "server": "202.50.253.99",
+   "port": 19999,
+   "udp": true,
+   "type": "ss",
+   "cipher": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "name": "DE_SS-50_free-nodes",
+   "server": "202.50.253.18",
+   "port": 19999,
+   "udp": true,
+   "type": "ss",
+   "cipher": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "name": "🇮🇹IT_2_1.5MB/s",
+   "server": "202.50.253.63",
+   "port": 19999,
+   "udp": true,
+   "type": "ss",
+   "cipher": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "name": "DE_SS-44_free-nodes",
    "server": "202.50.253.27",
    "port": 19999,
    "udp": true,
@@ -62,7 +128,7 @@
   },
   {
    "name": "🇮🇹_意大利_ITA_2",
-   "server": "202.50.253.54",
+   "server": "202.50.253.81",
    "port": 19999,
    "udp": true,
    "type": "ss",
@@ -70,62 +136,8 @@
    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   },
   {
-   "name": "🇮🇹_意大利_ITA_5",
-   "server": "202.50.253.99",
-   "port": 19999,
-   "udp": true,
-   "type": "ss",
-   "cipher": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  },
-  {
-   "name": "DE_SS-10_free-nodes",
-   "server": "202.50.253.54",
-   "port": 19999,
-   "udp": true,
-   "type": "ss",
-   "cipher": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  },
-  {
-   "name": "DE_SS-07_free-nodes",
-   "server": "202.50.253.90",
-   "port": 19999,
-   "udp": true,
-   "type": "ss",
-   "cipher": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  },
-  {
-   "name": "DE_SS-09_free-nodes",
-   "server": "202.50.253.63",
-   "port": 19999,
-   "udp": true,
-   "type": "ss",
-   "cipher": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  },
-  {
-   "name": "🇮🇹_www.v2nodes.com_ss-IT-1619..._5",
-   "server": "202.50.253.90",
-   "port": 19999,
-   "udp": true,
-   "type": "ss",
-   "cipher": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  },
-  {
-   "name": "DE_SS-06_free-nodes",
-   "server": "202.50.253.36",
-   "port": 19999,
-   "udp": true,
-   "type": "ss",
-   "cipher": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  },
-  {
-   "name": "DE_SS-12_free-nodes",
-   "server": "202.50.253.99",
+   "name": "未知_SS-05_free-nodes",
+   "server": "202.50.253.18",
    "port": 19999,
    "udp": true,
    "type": "ss",
@@ -134,15 +146,69 @@
   },
   {
    "name": "🇩🇪_德国_(27)",
-   "server": "47.254.143.169",
+   "server": "89.127.4.161",
    "port": 443,
    "udp": true,
    "type": "ss",
    "cipher": "2022-blake3-chacha20-poly1305",
-   "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+   "password": "hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o="
   },
   {
-   "name": "🇩🇪_www.v2nodes.com_ss-DE-1608...",
+   "name": "🏳_www.v2nodes.com_ss-",
+   "server": "89.127.4.161",
+   "port": 443,
+   "udp": true,
+   "type": "ss",
+   "cipher": "2022-blake3-chacha20-poly1305",
+   "password": "hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o="
+  },
+  {
+   "name": "shadowsocks-2103891204",
+   "server": "89.127.4.161",
+   "port": 443,
+   "udp": true,
+   "type": "ss",
+   "cipher": "2022-blake3-chacha20-poly1305",
+   "password": "hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o="
+  },
+  {
+   "name": "🇩🇪_德国_(29)",
+   "server": "104.224.47.81",
+   "port": 443,
+   "udp": true,
+   "type": "vless",
+   "uuid": "3fca127d-f515-4afe-8742-32478fc784e4",
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "crops-video.download",
+   "reality-opts": {
+    "public-key": "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc",
+    "short-id": ""
+   },
+   "client-fingerprint": "firefox",
+   "flow": "xtls-rprx-vision",
+   "network": "tcp"
+  },
+  {
+   "name": "未知_VLESS-38_free-nodes",
+   "server": "104.224.47.81",
+   "port": 443,
+   "udp": true,
+   "type": "vless",
+   "uuid": "3fca127d-f515-4afe-8742-32478fc784e4",
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "crops-video.download",
+   "reality-opts": {
+    "public-key": "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc",
+    "short-id": ""
+   },
+   "client-fingerprint": "firefox",
+   "flow": "xtls-rprx-vision",
+   "network": "tcp"
+  },
+  {
+   "name": "🇩🇪_德国_(10)",
    "server": "47.254.171.1",
    "port": 443,
    "udp": true,
@@ -151,34 +217,43 @@
    "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
   },
   {
-   "name": "DE_SS-05_free-nodes",
-   "server": "202.50.253.45",
-   "port": 19999,
-   "udp": true,
-   "type": "ss",
-   "cipher": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  },
-  {
-   "name": "🇮🇹_www.v2nodes.com_ss-IT-1619..._1",
-   "server": "202.50.253.36",
-   "port": 19999,
-   "udp": true,
-   "type": "ss",
-   "cipher": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  },
-  {
-   "name": "DE_-_zhuhai.uk_02",
-   "server": "47.254.183.65",
+   "name": "🇸🇪_瑞典_(2)",
+   "server": "94.185.83.38",
    "port": 443,
    "udp": true,
-   "type": "ss",
-   "cipher": "2022-blake3-chacha20-poly1305",
-   "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+   "type": "vless",
+   "uuid": "e7fcb8cf-318b-0002-bf77-890dda2ca769",
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "key-master-saver.com",
+   "reality-opts": {
+    "public-key": "6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY",
+    "short-id": "1c3e8241a8743df9"
+   },
+   "client-fingerprint": "chrome",
+   "flow": "xtls-rprx-vision",
+   "network": "tcp"
   },
   {
-   "name": "🇺🇸_美国_(20)",
+   "name": "未知_VLESS-16_free-nodes",
+   "server": "94.228.222.89",
+   "port": 443,
+   "udp": true,
+   "type": "vless",
+   "uuid": "792adb6f-cf3d-0001-92a7-018295ec24e6",
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "key-master-saver.com",
+   "reality-opts": {
+    "public-key": "6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY",
+    "short-id": "1c3e8241a8743df9"
+   },
+   "client-fingerprint": "chrome",
+   "flow": "xtls-rprx-vision",
+   "network": "tcp"
+  },
+  {
+   "name": "🇺🇸_美国_USA_5",
    "server": "47.77.239.41",
    "port": 443,
    "udp": true,
@@ -191,49 +266,71 @@
    "network": "tcp"
   },
   {
-   "name": "未知_SS-01_free-nodes",
-   "server": "202.50.253.63",
-   "port": 19999,
-   "udp": true,
-   "type": "ss",
-   "cipher": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  },
-  {
-   "name": "🇩🇪DE_1_2.2MB/s",
-   "server": "47.254.183.65",
+   "name": "🇦🇪_阿拉伯联合酋长国_(16)",
+   "server": "89.125.151.127",
    "port": 443,
    "udp": true,
    "type": "ss",
-   "cipher": "2022-blake3-chacha20-poly1305",
-   "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+   "cipher": "chacha20-ietf-poly1305",
+   "password": "2RXtncRmxOCPnNJvr9E2Ko"
   },
   {
-   "name": "🇺🇸_www.v2nodes.com_vless-US-1..._1",
-   "server": "199.102.217.41",
+   "name": "🇸🇨_塞舌尔_(27)",
+   "server": "196.242.10.64",
    "port": 443,
    "udp": true,
    "type": "vless",
-   "uuid": "eafa9bd1-1cad-4815-9cdf-6a44b30f18d6",
+   "uuid": "f89f6a45-0ef5-463e-b0ce-10ceb7ba6044",
    "tls": true,
    "skip-cert-verify": true,
-   "servername": "www.microsoft.com",
-   "network": "tcp"
+   "servername": "00a70eg.il1.safetunn.shop",
+   "reality-opts": {
+    "public-key": "9tLNjaDv04IT7lzxxv9GmHY8TZy1OdZ1IYJKGJcI7xI",
+    "short-id": "93dc5bd3c245edc3"
+   },
+   "client-fingerprint": "firefox",
+   "network": "grpc",
+   "grpc-opts": {
+    "grpc-service-name": "6b8f273de0a8"
+   }
   },
   {
-   "name": "🇺🇸_美国_(21)",
-   "server": "199.102.217.41",
+   "name": "🇮🇱_以色列_ISR",
+   "server": "196.242.10.64",
    "port": 443,
    "udp": true,
    "type": "vless",
-   "uuid": "eafa9bd1-1cad-4815-9cdf-6a44b30f18d6",
+   "uuid": "f89f6a45-0ef5-463e-b0ce-10ceb7ba6044",
    "tls": true,
    "skip-cert-verify": true,
-   "servername": "www.microsoft.com",
+   "servername": "805c0et.il1.safetunn.shop",
+   "reality-opts": {
+    "public-key": "_PmAltJdmbTFK8AH3rdXjDki7uCLFhfQ3ZNdTY3lUjQ",
+    "short-id": "f29a40c384d08fe7"
+   },
+   "client-fingerprint": "firefox",
+   "flow": "xtls-rprx-vision",
    "network": "tcp"
   },
   {
-   "name": "🇳🇱_www.v2nodes.com_vless-NL-1..._11",
+   "name": "🇩🇪_德国_DEU",
+   "server": "196.196.148.229",
+   "port": 443,
+   "udp": true,
+   "type": "vless",
+   "uuid": "e3a5bf36-5607-4fc7-bd56-a11d335e204b",
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "c3c488t.de27.hopnode.icu",
+   "reality-opts": {
+    "public-key": "Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg",
+    "short-id": "755b0495328ac861"
+   },
+   "client-fingerprint": "firefox",
+   "network": "tcp"
+  },
+  {
+   "name": "🇸🇨_塞舌尔_(11)",
    "server": "nl.alpheratzz.org",
    "port": 8443,
    "udp": true,
@@ -246,7 +343,63 @@
    "network": "tcp"
   },
   {
-   "name": "🇸🇨_塞舌尔_(21)",
+   "name": "🇸🇪_瑞典_(3)",
+   "server": "94.185.83.38",
+   "port": 443,
+   "udp": true,
+   "type": "vless",
+   "uuid": "e7fcb8cf-318b-0002-bf77-890dda2ca769",
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "key-master-saver.com",
+   "reality-opts": {
+    "public-key": "6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY",
+    "short-id": "1c3e8241a8743df9"
+   },
+   "client-fingerprint": "firefox",
+   "flow": "xtls-rprx-vision",
+   "network": "tcp"
+  },
+  {
+   "name": "瑞典+V2CROSS.COM",
+   "server": "94.185.83.38",
+   "port": 443,
+   "udp": true,
+   "type": "vless",
+   "uuid": "e7fcb8cf-318b-0002-bf77-890dda2ca769",
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "key-master-saver.com",
+   "reality-opts": {
+    "public-key": "6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY",
+    "short-id": "1c3e8241a8743df9"
+   },
+   "client-fingerprint": "chrome",
+   "flow": "xtls-rprx-vision",
+   "network": "tcp"
+  },
+  {
+   "name": "未知_VLESS-33_free-nodes",
+   "server": "89.40.1.66",
+   "port": 443,
+   "udp": true,
+   "type": "vless",
+   "uuid": "3f726ef3-1385-4715-9ca8-f3513c687240",
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "4f008dg.pl9.nodegate.club",
+   "reality-opts": {
+    "public-key": "k-gJmF2YZMvHT0BEhPwFwfggKar4SVwmven3j6PthEo",
+    "short-id": "5a315c38f545398e"
+   },
+   "client-fingerprint": "firefox",
+   "network": "grpc",
+   "grpc-opts": {
+    "grpc-service-name": "c93d46252fef"
+   }
+  },
+  {
+   "name": "🇸🇨_塞舌尔_(22)",
    "server": "nl.alpheratzz.org",
    "port": 8443,
    "udp": true,
@@ -272,7 +425,16 @@
    "network": "tcp"
   },
   {
-   "name": "🇩🇪_德国_(18)",
+   "name": "🇩🇪_德国_DEU-1",
+   "server": "47.254.143.169",
+   "port": 443,
+   "udp": true,
+   "type": "ss",
+   "cipher": "2022-blake3-chacha20-poly1305",
+   "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+  },
+  {
+   "name": "🇩🇪_DE德国(mibei77.com_米贝节点分享)",
    "server": "47.254.183.65",
    "port": 443,
    "udp": true,
@@ -281,127 +443,66 @@
    "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
   },
   {
-   "name": "未知_VLESS-03_free-nodes",
-   "server": "196.196.148.227",
+   "name": "🇱🇹_立陶宛_(3)",
+   "server": "89.40.1.66",
    "port": 443,
    "udp": true,
    "type": "vless",
-   "uuid": "2d0e52a0-2600-46a2-9b98-14ac868ce341",
+   "uuid": "3f726ef3-1385-4715-9ca8-f3513c687240",
    "tls": true,
    "skip-cert-verify": true,
-   "servername": "6d0d3ct.se5.h1clayd.shop",
+   "servername": "4f008dg.pl9.nodegate.club",
    "reality-opts": {
-    "public-key": "N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k",
-    "short-id": "5d790b096b251cd7"
+    "public-key": "k-gJmF2YZMvHT0BEhPwFwfggKar4SVwmven3j6PthEo",
+    "short-id": "5a315c38f545398e"
    },
    "client-fingerprint": "firefox",
-   "network": "tcp"
+   "network": "grpc",
+   "grpc-opts": {
+    "grpc-service-name": "c93d46252fef"
+   }
   },
   {
    "name": "塞舌尔+V2CROSS.COM-1",
-   "server": "196.242.3.9",
-   "port": 443,
+   "server": "nl.alpheratzz.org",
+   "port": 8443,
    "udp": true,
    "type": "vless",
-   "uuid": "e3a5bf36-5607-4fc7-bd56-a11d335e204b",
+   "uuid": "fedcf544-dc4f-4160-affc-d6aa35fc7e58",
    "tls": true,
    "skip-cert-verify": true,
-   "servername": "c12d96t.es7.h1clayd.click",
-   "reality-opts": {
-    "public-key": "9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w",
-    "short-id": "81aa48dc17a132ee"
-   },
-   "client-fingerprint": "chrome",
-   "network": "tcp"
-  },
-  {
-   "name": "🇸🇨_塞舌尔_(18)",
-   "server": "196.196.148.227",
-   "port": 443,
-   "udp": true,
-   "type": "vless",
-   "uuid": "2d0e52a0-2600-46a2-9b98-14ac868ce341",
-   "tls": true,
-   "skip-cert-verify": true,
-   "servername": "6d0d3ct.se5.h1clayd.shop",
-   "reality-opts": {
-    "public-key": "N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k",
-    "short-id": "5d790b096b251cd7"
-   },
-   "client-fingerprint": "firefox",
+   "servername": "api-v1-6b10251e.vmagnum.win",
+   "flow": "xtls-rprx-vision",
    "network": "tcp"
   },
   {
    "name": "塞舌尔+V2CROSS.COM-2",
-   "server": "196.242.3.9",
-   "port": 443,
+   "server": "nl.alpheratzz.org",
+   "port": 8443,
    "udp": true,
    "type": "vless",
-   "uuid": "e3a5bf36-5607-4fc7-bd56-a11d335e204b",
+   "uuid": "fedcf544-dc4f-4160-affc-d6aa35fc7e58",
    "tls": true,
    "skip-cert-verify": true,
-   "servername": "c12d96t.es7.h1clayd.click",
-   "reality-opts": {
-    "public-key": "9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w",
-    "short-id": "81aa48dc17a132ee"
-   },
-   "client-fingerprint": "chrome",
+   "servername": "api-v1-6b10251e.vmagnum.win",
+   "flow": "xtls-rprx-vision",
    "network": "tcp"
   },
   {
-   "name": "🇸🇮_斯洛文尼亚",
-   "server": "xray-bzvhnc.cranl.net",
+   "name": "🇺🇸_美国_(32)",
+   "server": "47.77.239.41",
    "port": 443,
    "udp": true,
    "type": "vless",
-   "uuid": "3f7a9c1e-5b2d-4e8a-9f3c-6d4b8a1e2f07",
+   "uuid": "cb42c4e1-bf58-4236-b2ca-80683b1f2562",
    "tls": true,
    "skip-cert-verify": true,
-   "servername": "xray-bzvhnc.cranl.net",
-   "network": "ws",
-   "ws-opts": {
-    "path": "/vless",
-    "headers": {
-     "Host": "xray-bzvhnc.cranl.net"
-    }
-   }
-  },
-  {
-   "name": "🇨🇾_塞浦路斯_(2)",
-   "server": "45.15.179.54",
-   "port": 443,
-   "udp": true,
-   "type": "vless",
-   "uuid": "891f0db1-7a8c-40b5-9c47-39f540e12c64",
-   "tls": true,
-   "skip-cert-verify": true,
-   "servername": "bdc5a0t.lt4.h1clayd.click",
-   "reality-opts": {
-    "public-key": "I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo",
-    "short-id": "0b7a02ad3ef5b4e3"
-   },
-   "client-fingerprint": "firefox",
+   "servername": "47.77.239.41",
+   "flow": "xtls-rprx-vision",
    "network": "tcp"
   },
   {
-   "name": "🇱🇹_立陶宛_(2)",
-   "server": "89.40.0.183",
-   "port": 443,
-   "udp": true,
-   "type": "vless",
-   "uuid": "891f0db1-7a8c-40b5-9c47-39f540e12c64",
-   "tls": true,
-   "skip-cert-verify": true,
-   "servername": "bdc5a0t.lt3.h1clayd.click",
-   "reality-opts": {
-    "public-key": "I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo",
-    "short-id": "0b7a02ad3ef5b4e3"
-   },
-   "client-fingerprint": "firefox",
-   "network": "tcp"
-  },
-  {
-   "name": "vless-2079513983",
+   "name": "🇨🇭_瑞士",
    "server": "194.147.173.117",
    "port": 443,
    "udp": true,
@@ -419,30 +520,187 @@
    }
   },
   {
-   "name": "🇱🇹_立陶宛_LTU",
-   "server": "89.40.0.183",
+   "name": "🇷🇺_俄罗斯_(12)",
+   "server": "176.114.83.147",
    "port": 443,
    "udp": true,
    "type": "vless",
-   "uuid": "891f0db1-7a8c-40b5-9c47-39f540e12c64",
+   "uuid": "00000000-0000-0001-0000-000000000000",
    "tls": true,
    "skip-cert-verify": true,
-   "servername": "bdc5a0t.lt3.h1clayd.click",
+   "servername": "okaqyrrjjtgvihuows.fcloudservices.site",
+   "network": "tcp"
+  },
+  {
+   "name": "🇸🇨_塞舌尔_(21)",
+   "server": "196.196.148.227",
+   "port": 443,
+   "udp": true,
+   "type": "vless",
+   "uuid": "2d0e52a0-2600-46a2-9b98-14ac868ce341",
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "6d0d3ct.se5.h1clayd.shop",
    "reality-opts": {
-    "public-key": "I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo",
-    "short-id": "0b7a02ad3ef5b4e3"
+    "public-key": "N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k",
+    "short-id": "5d790b096b251cd7"
    },
    "client-fingerprint": "firefox",
    "network": "tcp"
   },
   {
-   "name": "🇺🇸_US美国(mibei77.com_米贝节点分享)",
+   "name": "🇩🇪_www.v2nodes.com_ss-DE-1622...",
    "server": "47.254.143.169",
    "port": 443,
    "udp": true,
    "type": "ss",
    "cipher": "2022-blake3-chacha20-poly1305",
    "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+  },
+  {
+   "name": "未知_VLESS-15_free-nodes",
+   "server": "196.196.149.13",
+   "port": 25661,
+   "udp": true,
+   "type": "vless",
+   "uuid": "53a44f0c-a480-4042-802c-92e796ed77c9",
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "drive-spain.peregrine-sub.net",
+   "reality-opts": {
+    "public-key": "6KMo18LYdywJS5XccfIC2cRHxPrJ51MIMOHpqa5MRT4",
+    "short-id": "515609a16c7e755d"
+   },
+   "client-fingerprint": "chrome",
+   "flow": "xtls-rprx-vision",
+   "network": "tcp"
+  },
+  {
+   "name": "🇸🇨_塞舌尔_(25)",
+   "server": "196.196.149.13",
+   "port": 25661,
+   "udp": true,
+   "type": "vless",
+   "uuid": "53a44f0c-a480-4042-802c-92e796ed77c9",
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "drive-spain.peregrine-sub.net",
+   "reality-opts": {
+    "public-key": "6KMo18LYdywJS5XccfIC2cRHxPrJ51MIMOHpqa5MRT4",
+    "short-id": "515609a16c7e755d"
+   },
+   "client-fingerprint": "firefox",
+   "flow": "xtls-rprx-vision",
+   "network": "tcp"
+  },
+  {
+   "name": "未知_VLESS-25_free-nodes",
+   "server": "db66aft.ch1.h1clayd.click",
+   "port": 443,
+   "udp": true,
+   "type": "vless",
+   "uuid": "e3a5bf36-5607-4fc7-bd56-a11d335e204b",
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "db66aft.ch1.h1clayd.click",
+   "reality-opts": {
+    "public-key": "a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY",
+    "short-id": "8e80a263986b5eac"
+   },
+   "client-fingerprint": "firefox",
+   "network": "tcp"
+  },
+  {
+   "name": "未知_VLESS-39_free-nodes",
+   "server": "13.143.137.15",
+   "port": 31010,
+   "udp": true,
+   "type": "vless",
+   "uuid": "400a220c-4092-4a6c-96e5-55d63d88eb67",
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "a7e9803d2255.j.cloudfront.hls.ttvnw.net",
+   "reality-opts": {
+    "public-key": "KawfTtg-gA1i0gYyhnYOJqJ2a2ccAdWg-UajwqdMv0E",
+    "short-id": "2fb1f0c5f355bb10"
+   },
+   "client-fingerprint": "firefox",
+   "flow": "xtls-rprx-vision",
+   "network": "raw"
+  },
+  {
+   "name": "🇸🇨_塞舌尔_(14)",
+   "server": "196.242.3.9",
+   "port": 443,
+   "udp": true,
+   "type": "vless",
+   "uuid": "e3a5bf36-5607-4fc7-bd56-a11d335e204b",
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "3eee18g.es7.h1clayd.click",
+   "reality-opts": {
+    "public-key": "ZMBsIiSpbCxqFqLF0mQoU6biVUEt4VSBF27yNqGj6CM",
+    "short-id": "bcdf2f17d7371e1c"
+   },
+   "client-fingerprint": "firefox",
+   "network": "grpc",
+   "grpc-opts": {
+    "grpc-service-name": "014330a0bc49"
+   }
+  },
+  {
+   "name": "🇺🇸_美国_USA_2",
+   "server": "196.240.125.230",
+   "port": 8443,
+   "udp": true,
+   "type": "vless",
+   "uuid": "fedcf544-dc4f-4160-affc-d6aa35fc7e58",
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "api-v1-6b10251e.vmagnum.win",
+   "flow": "xtls-rprx-vision",
+   "network": "tcp"
+  },
+  {
+   "name": "🇨🇦_加拿大_(4)",
+   "server": "212.193.6.205",
+   "port": 443,
+   "udp": true,
+   "type": "ss",
+   "cipher": "chacha20-ietf-poly1305",
+   "password": "qXOkXQ1RuWoCcruQEaeJ9u"
+  },
+  {
+   "name": "🇩🇪_德国_(32)",
+   "server": "153.56.231.249",
+   "port": 443,
+   "udp": true,
+   "type": "vless",
+   "uuid": "f89f6a45-0ef5-463e-b0ce-10ceb7ba6044",
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "b1fca7g.pl11.hopnode.icu",
+   "reality-opts": {
+    "public-key": "IbrCHP5QoxtZUsiQ52wbZ2HRJqDLD5WErUHSFzCNWAQ",
+    "short-id": "761e084bfa7e0c78"
+   },
+   "client-fingerprint": "chrome",
+   "network": "grpc",
+   "grpc-opts": {
+    "grpc-service-name": "9de69a52a650"
+   }
+  },
+  {
+   "name": "🇷🇺_俄罗斯_(13)",
+   "server": "176.114.83.145",
+   "port": 443,
+   "udp": true,
+   "type": "vless",
+   "uuid": "00000000-0000-0001-0000-000000000000",
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "pahocvqbxnqezrxqgy.fcloudservices.site",
+   "network": "tcp"
   },
   {
    "name": "US_-_zhuhai.uk_01",
@@ -463,6 +721,192 @@
    "grpc-opts": {
     "grpc-service-name": "99f2107b03f8"
    }
+  },
+  {
+   "name": "FR_VLESS-40_free-nodes",
+   "server": "9.247.23.186",
+   "port": 443,
+   "udp": true,
+   "type": "vless",
+   "uuid": "3fca127d-f515-4afe-8742-32478fc784e4",
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "crops-video.download",
+   "reality-opts": {
+    "public-key": "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc",
+    "short-id": ""
+   },
+   "client-fingerprint": "firefox",
+   "flow": "xtls-rprx-vision",
+   "network": "tcp"
+  },
+  {
+   "name": "🇸🇨_塞舌尔_(8)",
+   "server": "196.242.3.9",
+   "port": 443,
+   "udp": true,
+   "type": "vless",
+   "uuid": "e3a5bf36-5607-4fc7-bd56-a11d335e204b",
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "c12d96t.es7.h1clayd.click",
+   "reality-opts": {
+    "public-key": "9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w",
+    "short-id": "81aa48dc17a132ee"
+   },
+   "client-fingerprint": "chrome",
+   "network": "tcp"
+  },
+  {
+   "name": "美国+V2CROSS.COM",
+   "server": "108.158.198.2",
+   "port": 443,
+   "udp": true,
+   "type": "vless",
+   "uuid": "7a42d986-f0b8-46e7-82cf-9516e168a613",
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "dkfsoyk9ju2as.cloudfront.net",
+   "network": "ws",
+   "ws-opts": {
+    "path": "/",
+    "headers": {
+     "Host": "dkfsoyk9ju2as.cloudfront.net"
+    }
+   }
+  },
+  {
+   "name": "🇸🇨_塞舌尔_(9)",
+   "server": "196.242.3.9",
+   "port": 443,
+   "udp": true,
+   "type": "vless",
+   "uuid": "e3a5bf36-5607-4fc7-bd56-a11d335e204b",
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "c12d96t.es7.h1clayd.click",
+   "reality-opts": {
+    "public-key": "9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w",
+    "short-id": "81aa48dc17a132ee"
+   },
+   "client-fingerprint": "chrome",
+   "network": "tcp"
+  },
+  {
+   "name": "🇸🇨_塞舌尔_(16)",
+   "server": "196.242.3.9",
+   "port": 443,
+   "udp": true,
+   "type": "vless",
+   "uuid": "e3a5bf36-5607-4fc7-bd56-a11d335e204b",
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "c12d96t.es7.h1clayd.click",
+   "reality-opts": {
+    "public-key": "9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w",
+    "short-id": "81aa48dc17a132ee"
+   },
+   "client-fingerprint": "chrome",
+   "network": "tcp"
+  },
+  {
+   "name": "vless-2074058458",
+   "server": "108.158.198.2",
+   "port": 443,
+   "udp": true,
+   "type": "vless",
+   "uuid": "7a42d986-f0b8-46e7-82cf-9516e168a613",
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "dkfsoyk9ju2as.cloudfront.net",
+   "network": "ws",
+   "ws-opts": {
+    "path": "/",
+    "headers": {
+     "Host": "dkfsoyk9ju2as.cloudfront.net"
+    }
+   }
+  },
+  {
+   "name": "🇸🇨_塞舌尔_(20)",
+   "server": "196.242.3.9",
+   "port": 443,
+   "udp": true,
+   "type": "vless",
+   "uuid": "e3a5bf36-5607-4fc7-bd56-a11d335e204b",
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "c12d96t.es7.h1clayd.click",
+   "reality-opts": {
+    "public-key": "9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w",
+    "short-id": "81aa48dc17a132ee"
+   },
+   "client-fingerprint": "firefox",
+   "network": "tcp"
+  },
+  {
+   "name": "GB_TROJAN-34_free-nodes",
+   "server": "159.194.246.98",
+   "port": 2095,
+   "udp": true,
+   "type": "trojan",
+   "password": "5GLNLmNZFM",
+   "sni": "159.194.246.98",
+   "skip-cert-verify": true,
+   "tls": true
+  },
+  {
+   "name": "🇸🇨_塞舌尔_(13)",
+   "server": "196.242.3.9",
+   "port": 443,
+   "udp": true,
+   "type": "vless",
+   "uuid": "e3a5bf36-5607-4fc7-bd56-a11d335e204b",
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "c12d96t.es7.h1clayd.click",
+   "reality-opts": {
+    "public-key": "9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w",
+    "short-id": "81aa48dc17a132ee"
+   },
+   "client-fingerprint": "chrome",
+   "network": "tcp"
+  },
+  {
+   "name": "vless-2074022181",
+   "server": "108.158.198.2",
+   "port": 443,
+   "udp": true,
+   "type": "vless",
+   "uuid": "7a42d986-f0b8-46e7-82cf-9516e168a613",
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "dkfsoyk9ju2as.cloudfront.net",
+   "network": "ws",
+   "ws-opts": {
+    "path": "/",
+    "headers": {
+     "Host": "dkfsoyk9ju2as.cloudfront.net"
+    }
+   }
+  },
+  {
+   "name": "vless-2073952322",
+   "server": "108.158.198.2",
+   "port": 443,
+   "udp": true,
+   "type": "vless",
+   "uuid": "7a42d986-f0b8-46e7-82cf-9516e168a613",
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "dkfsoyk9ju2as.cloudfront.net",
+   "network": "ws",
+   "ws-opts": {
+    "path": "/",
+    "headers": {
+     "Host": "dkfsoyk9ju2as.cloudfront.net"
+    }
+   }
   }
  ],
  "proxy-groups": [
@@ -470,45 +914,72 @@
    "name": "自动选择",
    "type": "url-test",
    "proxies": [
-    "vmess-2085534634",
-    "🇮🇹_意大利_ITA_3",
-    "DE_SS-08_free-nodes",
-    "DE_SS-13_free-nodes",
     "新西兰+V2CROSS.COM",
-    "🇮🇹_意大利_ITA_1",
+    "未知_SS-11_free-nodes",
+    "DE_SS-41_free-nodes",
+    "DE_SS-45_free-nodes",
+    "DE_SS-49_free-nodes",
+    "新西兰+V2CROSS.COM-1",
+    "DE_SS-48_free-nodes",
+    "DE_SS-46_free-nodes",
+    "DE_SS-42_free-nodes",
+    "未知_SS-03_free-nodes",
+    "未知_SS-13_free-nodes",
+    "DE_SS-50_free-nodes",
+    "🇮🇹IT_2_1.5MB/s",
+    "DE_SS-44_free-nodes",
     "🇮🇹_意大利_ITA_2",
-    "🇮🇹_意大利_ITA_5",
-    "DE_SS-10_free-nodes",
-    "DE_SS-07_free-nodes",
-    "DE_SS-09_free-nodes",
-    "🇮🇹_www.v2nodes.com_ss-IT-1619..._5",
-    "DE_SS-06_free-nodes",
-    "DE_SS-12_free-nodes",
+    "未知_SS-05_free-nodes",
     "🇩🇪_德国_(27)",
-    "🇩🇪_www.v2nodes.com_ss-DE-1608...",
-    "DE_SS-05_free-nodes",
-    "🇮🇹_www.v2nodes.com_ss-IT-1619..._1",
-    "DE_-_zhuhai.uk_02",
-    "🇺🇸_美国_(20)",
-    "未知_SS-01_free-nodes",
-    "🇩🇪DE_1_2.2MB/s",
-    "🇺🇸_www.v2nodes.com_vless-US-1..._1",
-    "🇺🇸_美国_(21)",
-    "🇳🇱_www.v2nodes.com_vless-NL-1..._11",
-    "🇸🇨_塞舌尔_(21)",
+    "🏳_www.v2nodes.com_ss-",
+    "shadowsocks-2103891204",
+    "🇩🇪_德国_(29)",
+    "未知_VLESS-38_free-nodes",
+    "🇩🇪_德国_(10)",
+    "🇸🇪_瑞典_(2)",
+    "未知_VLESS-16_free-nodes",
+    "🇺🇸_美国_USA_5",
+    "🇦🇪_阿拉伯联合酋长国_(16)",
+    "🇸🇨_塞舌尔_(27)",
+    "🇮🇱_以色列_ISR",
+    "🇩🇪_德国_DEU",
+    "🇸🇨_塞舌尔_(11)",
+    "🇸🇪_瑞典_(3)",
+    "瑞典+V2CROSS.COM",
+    "未知_VLESS-33_free-nodes",
+    "🇸🇨_塞舌尔_(22)",
     "塞舌尔+V2CROSS.COM",
-    "🇩🇪_德国_(18)",
-    "未知_VLESS-03_free-nodes",
+    "🇩🇪_德国_DEU-1",
+    "🇩🇪_DE德国(mibei77.com_米贝节点分享)",
+    "🇱🇹_立陶宛_(3)",
     "塞舌尔+V2CROSS.COM-1",
-    "🇸🇨_塞舌尔_(18)",
     "塞舌尔+V2CROSS.COM-2",
-    "🇸🇮_斯洛文尼亚",
-    "🇨🇾_塞浦路斯_(2)",
-    "🇱🇹_立陶宛_(2)",
-    "vless-2079513983",
-    "🇱🇹_立陶宛_LTU",
-    "🇺🇸_US美国(mibei77.com_米贝节点分享)",
-    "US_-_zhuhai.uk_01"
+    "🇺🇸_美国_(32)",
+    "🇨🇭_瑞士",
+    "🇷🇺_俄罗斯_(12)",
+    "🇸🇨_塞舌尔_(21)",
+    "🇩🇪_www.v2nodes.com_ss-DE-1622...",
+    "未知_VLESS-15_free-nodes",
+    "🇸🇨_塞舌尔_(25)",
+    "未知_VLESS-25_free-nodes",
+    "未知_VLESS-39_free-nodes",
+    "🇸🇨_塞舌尔_(14)",
+    "🇺🇸_美国_USA_2",
+    "🇨🇦_加拿大_(4)",
+    "🇩🇪_德国_(32)",
+    "🇷🇺_俄罗斯_(13)",
+    "US_-_zhuhai.uk_01",
+    "FR_VLESS-40_free-nodes",
+    "🇸🇨_塞舌尔_(8)",
+    "美国+V2CROSS.COM",
+    "🇸🇨_塞舌尔_(9)",
+    "🇸🇨_塞舌尔_(16)",
+    "vless-2074058458",
+    "🇸🇨_塞舌尔_(20)",
+    "GB_TROJAN-34_free-nodes",
+    "🇸🇨_塞舌尔_(13)",
+    "vless-2074022181",
+    "vless-2073952322"
    ],
    "url": "https://www.gstatic.com/generate_204",
    "interval": 120,

@@ -1,7 +1,16 @@
 {
  "proxies": [
   {
-   "name": "🇩🇪_德国_DEU_11",
+   "name": "伊朗+V2CROSS.COM",
+   "server": "151.242.31.198",
+   "port": 19999,
+   "udp": true,
+   "type": "ss",
+   "cipher": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "name": "伊朗+V2CROSS.COM-1",
    "server": "151.242.31.18",
    "port": 19999,
    "udp": true,
@@ -19,16 +28,7 @@
    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   },
   {
-   "name": "🇩🇪_德国_DEU",
-   "server": "151.242.31.198",
-   "port": 19999,
-   "udp": true,
-   "type": "ss",
-   "cipher": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  },
-  {
-   "name": "🇩🇪_德国_DEU-1",
+   "name": "🇩🇪_德国_DEU_11",
    "server": "151.242.31.18",
    "port": 19999,
    "udp": true,
@@ -50,21 +50,44 @@
    "servername": "xmfhlpy.com"
   },
   {
-   "name": "新西兰_V2CROSS.COM",
-   "type": "vmess",
-   "server": "202.50.253.141",
-   "port": 11371,
-   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-   "alterId": 0,
-   "cipher": "auto",
+   "name": "乌克兰+V2CROSS.COM",
+   "server": "178.93.212.106",
+   "port": 52014,
    "udp": true,
+   "type": "vless",
+   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
    "tls": true,
    "skip-cert-verify": true,
-   "servername": "xmfhlpy.com"
+   "servername": "cloudflare.com",
+   "reality-opts": {
+    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+    "short-id": "d4b7e8c1a9f2b3e5"
+   },
+   "client-fingerprint": "random",
+   "flow": "xtls-rprx-vision",
+   "network": "tcp"
+  },
+  {
+   "name": "乌克兰+V2CROSS.COM-1",
+   "server": "178.93.212.133",
+   "port": 52014,
+   "udp": true,
+   "type": "vless",
+   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "cloudflare.com",
+   "reality-opts": {
+    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+    "short-id": "d4b7e8c1a9f2b3e5"
+   },
+   "client-fingerprint": "random",
+   "flow": "xtls-rprx-vision",
+   "network": "tcp"
   },
   {
    "name": "美国+V2CROSS.COM",
-   "server": "170.62.194.104",
+   "server": "170.62.194.101",
    "port": 443,
    "udp": true,
    "type": "vless",
@@ -76,12 +99,12 @@
     "public-key": "1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A",
     "short-id": "eb3f70d5c2adb308"
    },
-   "client-fingerprint": "chrome",
+   "client-fingerprint": "firefox",
    "flow": "xtls-rprx-vision",
    "network": "tcp"
   },
   {
-   "name": "🇩🇪_德国_DEU-2",
+   "name": "🇩🇪_德国_DEU",
    "type": "vmess",
    "server": "151.242.31.188",
    "port": 1270,
@@ -118,6 +141,42 @@
    "tls": true,
    "skip-cert-verify": true,
    "servername": "xmfhlpy.com"
+  },
+  {
+   "name": "美国+V2CROSS.COM-1",
+   "server": "170.62.194.104",
+   "port": 443,
+   "udp": true,
+   "type": "vless",
+   "uuid": "e9a26cdb-9557-4575-971b-49ce16f905ac",
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "anytype.io",
+   "reality-opts": {
+    "public-key": "1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A",
+    "short-id": "eb3f70d5c2adb308"
+   },
+   "client-fingerprint": "chrome",
+   "flow": "xtls-rprx-vision",
+   "network": "tcp"
+  },
+  {
+   "name": "美国+V2CROSS.COM-2",
+   "server": "170.62.194.101",
+   "port": 443,
+   "udp": true,
+   "type": "vless",
+   "uuid": "e9a26cdb-9557-4575-971b-49ce16f905ac",
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "anytype.io",
+   "reality-opts": {
+    "public-key": "1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A",
+    "short-id": "eb3f70d5c2adb308"
+   },
+   "client-fingerprint": "chrome",
+   "flow": "xtls-rprx-vision",
+   "network": "tcp"
   }
  ],
  "proxy-groups": [
@@ -125,16 +184,19 @@
    "name": "自动选择",
    "type": "url-test",
    "proxies": [
-    "🇩🇪_德国_DEU_11",
+    "伊朗+V2CROSS.COM",
+    "伊朗+V2CROSS.COM-1",
     "🇩🇪_德国_DEU_12",
-    "🇩🇪_德国_DEU",
-    "🇩🇪_德国_DEU-1",
+    "🇩🇪_德国_DEU_11",
     "🇺🇸_美国_USA_5",
-    "新西兰_V2CROSS.COM",
+    "乌克兰+V2CROSS.COM",
+    "乌克兰+V2CROSS.COM-1",
     "美国+V2CROSS.COM",
-    "🇩🇪_德国_DEU-2",
+    "🇩🇪_德国_DEU",
     "🇺🇸_美国_USA",
-    "🇸🇪SE_2_2.0MB/s"
+    "🇸🇪SE_2_2.0MB/s",
+    "美国+V2CROSS.COM-1",
+    "美国+V2CROSS.COM-2"
    ],
    "url": "https://www.gstatic.com/generate_204",
    "interval": 120,

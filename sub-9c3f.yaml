@@ -1,7 +1,7 @@
 {
  "proxies": [
   {
-   "name": "🇺🇸_US美国(mibei77.com_米贝节点分享)",
+   "name": "美国_",
    "type": "vmess",
    "server": "40.27.216.51",
    "port": 11371,
@@ -27,7 +27,81 @@
    "servername": "gb.uniquenames.net"
   },
   {
-   "name": "DE_-_zhuhai.uk_02",
+   "name": "vless-2212030856",
+   "server": "112.121.184.194",
+   "port": 10002,
+   "udp": true,
+   "type": "vless",
+   "uuid": "3f66a75b-bea0-4ff7-9f3e-292186dea758",
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "cloudflare.com",
+   "reality-opts": {
+    "public-key": "Ar36unLg6MCbFSnbEoGRdgK9kgIH4p4GE5KYxRpg7DE",
+    "short-id": "9c131dce"
+   },
+   "client-fingerprint": "chrome",
+   "network": "tcp"
+  },
+  {
+   "name": "🇩🇪_德国_DEU_14",
+   "type": "vmess",
+   "server": "151.242.31.105",
+   "port": 11371,
+   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+   "alterId": 0,
+   "cipher": "auto",
+   "udp": true,
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "xmfhlpy.com"
+  },
+  {
+   "name": "🇩🇪_德国_DEU_15",
+   "type": "vmess",
+   "server": "64.204.147.71",
+   "port": 1270,
+   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+   "alterId": 0,
+   "cipher": "auto",
+   "udp": true,
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "xmfhlpy.com"
+  },
+  {
+   "name": "巴西+V2CROSS.COM",
+   "server": "189.74.115.10",
+   "port": 443,
+   "udp": true,
+   "type": "vless",
+   "uuid": "7b874035-5cb5-4942-9998-5789ff17462e",
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "api.erlenwiese.top",
+   "reality-opts": {
+    "public-key": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
+    "short-id": "a8"
+   },
+   "client-fingerprint": "firefox",
+   "flow": "xtls-rprx-vision",
+   "network": "tcp"
+  },
+  {
+   "name": "🇲🇽_墨西哥_MEX",
+   "type": "vmess",
+   "server": "151.242.20.8",
+   "port": 1270,
+   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+   "alterId": 0,
+   "cipher": "auto",
+   "udp": true,
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "xmfhlpy.com"
+  },
+  {
+   "name": "DE_-_zhuhai.uk_01",
    "server": "170.62.194.103",
    "port": 443,
    "udp": true,
@@ -43,45 +117,25 @@
    "client-fingerprint": "chrome",
    "flow": "xtls-rprx-vision",
    "network": "tcp"
+  },
+  {
+   "name": "🇨🇿_捷克_CZE",
+   "server": "189.74.118.19",
+   "port": 443,
+   "udp": true,
+   "type": "vless",
+   "uuid": "7b874035-5cb5-4942-9998-5789ff17462e",
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "api.visteno.site",
+   "network": "grpc",
+   "grpc-opts": {
+    "grpc-service-name": "r7Kp4mN9tQ2v"
+   }
   },
   {
    "name": "美国+V2CROSS.COM",
-   "server": "170.62.194.104",
-   "port": 443,
-   "udp": true,
-   "type": "vless",
-   "uuid": "e9a26cdb-9557-4575-971b-49ce16f905ac",
-   "tls": true,
-   "skip-cert-verify": true,
-   "servername": "anytype.io",
-   "reality-opts": {
-    "public-key": "1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A",
-    "short-id": "eb3f70d5c2adb308"
-   },
-   "client-fingerprint": "chrome",
-   "flow": "xtls-rprx-vision",
-   "network": "tcp"
-  },
-  {
-   "name": "德国+V2CROSS.COM",
-   "server": "212.2.39.52",
-   "port": 443,
-   "udp": true,
-   "type": "vless",
-   "uuid": "2d6b68d0-8376-4338-8225-db1c8226a6eb",
-   "tls": true,
-   "skip-cert-verify": true,
-   "servername": "8d3887t.nl25.h1clayd.shop",
-   "reality-opts": {
-    "public-key": "U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM",
-    "short-id": "3c32e1d148f1b29c"
-   },
-   "client-fingerprint": "chrome",
-   "network": "tcp"
-  },
-  {
-   "name": "美国+V2CROSS.COM-1",
-   "server": "170.62.194.103",
+   "server": "170.62.194.101",
    "port": 443,
    "udp": true,
    "type": "vless",
@@ -120,12 +174,16 @@
    "name": "自动选择",
    "type": "url-test",
    "proxies": [
-    "🇺🇸_US美国(mibei77.com_米贝节点分享)",
+    "美国_",
     "剩余流量：24.28_GB",
-    "DE_-_zhuhai.uk_02",
+    "vless-2212030856",
+    "🇩🇪_德国_DEU_14",
+    "🇩🇪_德国_DEU_15",
+    "巴西+V2CROSS.COM",
+    "🇲🇽_墨西哥_MEX",
+    "DE_-_zhuhai.uk_01",
+    "🇨🇿_捷克_CZE",
     "美国+V2CROSS.COM",
-    "德国+V2CROSS.COM",
-    "美国+V2CROSS.COM-1",
     "未知_VLESS-02_free-nodes"
    ],
    "url": "https://www.gstatic.com/generate_204",

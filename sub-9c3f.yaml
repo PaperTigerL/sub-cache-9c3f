@@ -1,7 +1,29 @@
 {
  "proxies": [
   {
-   "name": "剩余流量：24_GB",
+   "name": "🇮🇹_意大利_ITA_1",
+   "server": "202.50.253.65",
+   "port": 19999,
+   "udp": true,
+   "type": "ss",
+   "cipher": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "name": "🇺🇸_美国_USA_6",
+   "type": "vmess",
+   "server": "40.27.216.51",
+   "port": 11371,
+   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+   "alterId": 0,
+   "cipher": "auto",
+   "udp": true,
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "xmfhlpy.com"
+  },
+  {
+   "name": "剩余流量：23.91_GB",
    "type": "vmess",
    "server": "p05.rghvf.sbs",
    "port": 12332,
@@ -12,19 +34,6 @@
    "tls": true,
    "skip-cert-verify": true,
    "servername": "gb.uniquenames.net"
-  },
-  {
-   "name": "🇩🇪_德国_DEU_12",
-   "type": "vmess",
-   "server": "64.204.147.71",
-   "port": 1270,
-   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-   "alterId": 0,
-   "cipher": "auto",
-   "udp": true,
-   "tls": true,
-   "skip-cert-verify": true,
-   "servername": "xmfhlpy.com"
   },
   {
    "name": "🇺🇸_美国_USA",
@@ -40,45 +49,9 @@
    "servername": "202.50.253.96"
   },
   {
-   "name": "🇮🇹_意大利_ITA",
-   "server": "202.50.253.70",
-   "port": 52014,
-   "udp": true,
-   "type": "vless",
-   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-   "tls": true,
-   "skip-cert-verify": true,
-   "servername": "cloudflare.com",
-   "reality-opts": {
-    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-    "short-id": "d4b7e8c1a9f2b3e5"
-   },
-   "client-fingerprint": "random",
-   "flow": "xtls-rprx-vision",
-   "network": "tcp"
-  },
-  {
-   "name": "🇮🇹_意大利_ITA-1",
-   "server": "202.50.253.97",
-   "port": 52014,
-   "udp": true,
-   "type": "vless",
-   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-   "tls": true,
-   "skip-cert-verify": true,
-   "servername": "cloudflare.com",
-   "reality-opts": {
-    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-    "short-id": "d4b7e8c1a9f2b3e5"
-   },
-   "client-fingerprint": "random",
-   "flow": "xtls-rprx-vision",
-   "network": "tcp"
-  },
-  {
-   "name": "🇺🇸_美国_USA_6",
+   "name": "🇮🇹_意大利_ITA_5",
    "type": "vmess",
-   "server": "40.27.216.51",
+   "server": "202.50.253.69",
    "port": 11371,
    "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
    "alterId": 0,
@@ -87,6 +60,24 @@
    "tls": true,
    "skip-cert-verify": true,
    "servername": "xmfhlpy.com"
+  },
+  {
+   "name": "美国+V2CROSS.COM",
+   "server": "170.62.194.101",
+   "port": 443,
+   "udp": true,
+   "type": "vless",
+   "uuid": "e9a26cdb-9557-4575-971b-49ce16f905ac",
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "anytype.io",
+   "reality-opts": {
+    "public-key": "1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A",
+    "short-id": "eb3f70d5c2adb308"
+   },
+   "client-fingerprint": "firefox",
+   "flow": "xtls-rprx-vision",
+   "network": "tcp"
   },
   {
    "name": "DE_-_zhuhai.uk_01",
@@ -107,25 +98,20 @@
    "network": "tcp"
   },
   {
-   "name": "美国+V2CROSS.COM",
-   "server": "170.62.194.104",
-   "port": 443,
+   "name": "🇩🇪_德国_DEU_13",
+   "type": "vmess",
+   "server": "151.242.31.105",
+   "port": 11371,
+   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+   "alterId": 0,
+   "cipher": "auto",
    "udp": true,
-   "type": "vless",
-   "uuid": "e9a26cdb-9557-4575-971b-49ce16f905ac",
    "tls": true,
    "skip-cert-verify": true,
-   "servername": "anytype.io",
-   "reality-opts": {
-    "public-key": "1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A",
-    "short-id": "eb3f70d5c2adb308"
-   },
-   "client-fingerprint": "chrome",
-   "flow": "xtls-rprx-vision",
-   "network": "tcp"
+   "servername": "xmfhlpy.com"
   },
   {
-   "name": "🇲🇽_墨西哥_MEX_2",
+   "name": "🇲🇽MX_1_1.2MB/s",
    "type": "vmess",
    "server": "151.242.20.8",
    "port": 1270,
@@ -138,8 +124,21 @@
    "servername": "xmfhlpy.com"
   },
   {
-   "name": "🇹🇭_泰国_THA",
-   "server": "170.62.194.104",
+   "name": "🇩🇪_德国_DEU_14",
+   "type": "vmess",
+   "server": "64.204.147.71",
+   "port": 1270,
+   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+   "alterId": 0,
+   "cipher": "auto",
+   "udp": true,
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "xmfhlpy.com"
+  },
+  {
+   "name": "美国+V2CROSS.COM-1",
+   "server": "170.62.194.101",
    "port": 443,
    "udp": true,
    "type": "vless",
@@ -171,6 +170,42 @@
    },
    "client-fingerprint": "firefox",
    "network": "tcp"
+  },
+  {
+   "name": "芬兰+V2CROSS.COM",
+   "server": "6eceedt.tr2.safetunn.shop",
+   "port": 443,
+   "udp": true,
+   "type": "vless",
+   "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "6eceedt.tr2.safetunn.shop",
+   "reality-opts": {
+    "public-key": "oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY",
+    "short-id": "35743ad235e9b7aa"
+   },
+   "client-fingerprint": "firefox",
+   "flow": "xtls-rprx-vision",
+   "network": "tcp"
+  },
+  {
+   "name": "乌克兰+V2CROSS.COM",
+   "server": "178.93.212.169",
+   "port": 52014,
+   "udp": true,
+   "type": "vless",
+   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "cloudflare.com",
+   "reality-opts": {
+    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+    "short-id": "d4b7e8c1a9f2b3e5"
+   },
+   "client-fingerprint": "random",
+   "flow": "xtls-rprx-vision",
+   "network": "tcp"
   }
  ],
  "proxy-groups": [
@@ -178,17 +213,20 @@
    "name": "自动选择",
    "type": "url-test",
    "proxies": [
-    "剩余流量：24_GB",
-    "🇩🇪_德国_DEU_12",
-    "🇺🇸_美国_USA",
-    "🇮🇹_意大利_ITA",
-    "🇮🇹_意大利_ITA-1",
+    "🇮🇹_意大利_ITA_1",
     "🇺🇸_美国_USA_6",
-    "DE_-_zhuhai.uk_01",
+    "剩余流量：23.91_GB",
+    "🇺🇸_美国_USA",
+    "🇮🇹_意大利_ITA_5",
     "美国+V2CROSS.COM",
-    "🇲🇽_墨西哥_MEX_2",
-    "🇹🇭_泰国_THA",
-    "未知_VLESS-37_free-nodes"
+    "DE_-_zhuhai.uk_01",
+    "🇩🇪_德国_DEU_13",
+    "🇲🇽MX_1_1.2MB/s",
+    "🇩🇪_德国_DEU_14",
+    "美国+V2CROSS.COM-1",
+    "未知_VLESS-37_free-nodes",
+    "芬兰+V2CROSS.COM",
+    "乌克兰+V2CROSS.COM"
    ],
    "url": "https://www.gstatic.com/generate_204",
    "interval": 120,

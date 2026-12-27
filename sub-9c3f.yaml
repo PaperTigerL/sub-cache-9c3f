@@ -23,57 +23,22 @@
    "servername": "gb.uniquenames.net"
   },
   {
+   "name": "新西兰_V2CROSS.COM",
+   "type": "vmess",
+   "server": "202.50.253.69",
+   "port": 11371,
+   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+   "alterId": 0,
+   "cipher": "auto",
+   "udp": true,
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "xmfhlpy.com"
+  },
+  {
    "name": "美国_加州",
    "type": "vmess",
-   "server": "64.204.147.89",
-   "port": 1270,
-   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-   "alterId": 0,
-   "cipher": "auto",
-   "udp": true,
-   "tls": true,
-   "skip-cert-verify": true,
-   "servername": "xmfhlpy.com"
-  },
-  {
-   "name": "🇩🇪_德国_DEU_4",
-   "type": "vmess",
    "server": "64.204.147.251",
-   "port": 1270,
-   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-   "alterId": 0,
-   "cipher": "auto",
-   "udp": true,
-   "tls": true,
-   "skip-cert-verify": true,
-   "servername": "xmfhlpy.com"
-  },
-  {
-   "name": "🇲🇽_墨西哥_MEX",
-   "type": "vmess",
-   "server": "151.242.20.26",
-   "port": 1270,
-   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-   "alterId": 0,
-   "cipher": "auto",
-   "udp": true,
-   "tls": true,
-   "skip-cert-verify": true,
-   "servername": "xmfhlpy.com"
-  },
-  {
-   "name": "🇧🇷BR_8_1.9MB/s",
-   "server": "151.244.213.36",
-   "port": 19999,
-   "udp": true,
-   "type": "ss",
-   "cipher": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  },
-  {
-   "name": "美国_加州-1",
-   "type": "vmess",
-   "server": "64.204.147.53",
    "port": 1270,
    "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
    "alterId": 0,
@@ -97,6 +62,58 @@
    "servername": "xmfhlpy.com"
   },
   {
+   "name": "🇲🇽_墨西哥_MEX",
+   "type": "vmess",
+   "server": "151.242.20.26",
+   "port": 1270,
+   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+   "alterId": 0,
+   "cipher": "auto",
+   "udp": true,
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "xmfhlpy.com"
+  },
+  {
+   "name": "🇩🇪_德国_DEU_7",
+   "type": "vmess",
+   "server": "64.204.147.89",
+   "port": 1270,
+   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+   "alterId": 0,
+   "cipher": "auto",
+   "udp": true,
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "xmfhlpy.com"
+  },
+  {
+   "name": "英国+V2CROSS.COM",
+   "server": "2.27.197.1",
+   "port": 443,
+   "udp": true,
+   "type": "vless",
+   "uuid": "3835ddf1-0858-47f9-9bf4-38e6b9db5aa2",
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "1.1.1.1",
+   "reality-opts": {
+    "public-key": "fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI",
+    "short-id": "db04ce8bdb8900f1"
+   },
+   "client-fingerprint": "firefox",
+   "network": "tcp"
+  },
+  {
+   "name": "伊朗+V2CROSS.COM",
+   "server": "151.244.213.36",
+   "port": 19999,
+   "udp": true,
+   "type": "ss",
+   "cipher": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
    "name": "🇩🇪_德国_DEU_6",
    "type": "vmess",
    "server": "64.204.147.69",
@@ -110,10 +127,10 @@
    "servername": "xmfhlpy.com"
   },
   {
-   "name": "🇮🇹_意大利_ITA",
+   "name": "美国_加州-1",
    "type": "vmess",
-   "server": "202.50.253.69",
-   "port": 11371,
+   "server": "64.204.147.53",
+   "port": 1270,
    "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
    "alterId": 0,
    "cipher": "auto",
@@ -123,19 +140,17 @@
    "servername": "xmfhlpy.com"
   },
   {
-   "name": "🇩🇪_德国_DEU_6-1",
-   "server": "135.126.85.18",
-   "port": 443,
+   "name": "🇩🇪_德国_DEU_8",
+   "type": "vmess",
+   "server": "82.153.62.44",
+   "port": 1270,
+   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+   "alterId": 0,
+   "cipher": "auto",
    "udp": true,
-   "type": "vless",
-   "uuid": "645710cd-317d-420b-bb07-db6620cc65d0",
    "tls": true,
    "skip-cert-verify": true,
-   "servername": "quill-harbor.cdn.cachefleet.com",
-   "network": "grpc",
-   "grpc-opts": {
-    "grpc-service-name": "15e506a251cb5002"
-   }
+   "servername": "xmfhlpy.com"
   },
   {
    "name": "🇩🇪DE_6_2.1MB/s",
@@ -153,10 +168,27 @@
    }
   },
   {
-   "name": "🇩🇪_德国_DEU_8",
+   "name": "未知_VLESS-02_free-nodes",
+   "server": "196.196.148.227",
+   "port": 443,
+   "udp": true,
+   "type": "vless",
+   "uuid": "2d0e52a0-2600-46a2-9b98-14ac868ce341",
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "6d0d3ct.se5.h1clayd.shop",
+   "reality-opts": {
+    "public-key": "N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k",
+    "short-id": "5d790b096b251cd7"
+   },
+   "client-fingerprint": "firefox",
+   "network": "tcp"
+  },
+  {
+   "name": "伊朗_V2CROSS.COM",
    "type": "vmess",
-   "server": "82.153.62.44",
-   "port": 1270,
+   "server": "151.244.213.33",
+   "port": 11371,
    "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
    "alterId": 0,
    "cipher": "auto",
@@ -179,76 +211,20 @@
    "servername": "151.244.213.35"
   },
   {
-   "name": "伊朗_V2CROSS.COM",
-   "type": "vmess",
-   "server": "151.244.213.62",
-   "port": 1270,
-   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-   "alterId": 0,
-   "cipher": "auto",
-   "udp": true,
-   "tls": true,
-   "skip-cert-verify": true,
-   "servername": "xmfhlpy.com"
-  },
-  {
-   "name": "🇧🇷_巴西_BRA_12",
-   "type": "vmess",
-   "server": "151.244.213.60",
-   "port": 11371,
-   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-   "alterId": 0,
-   "cipher": "auto",
-   "udp": true,
-   "tls": true,
-   "skip-cert-verify": true,
-   "servername": "xmfhlpy.com"
-  },
-  {
-   "name": "伊朗_V2CROSS.COM-1",
-   "type": "vmess",
-   "server": "151.244.213.33",
-   "port": 11371,
-   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-   "alterId": 0,
-   "cipher": "auto",
-   "udp": true,
-   "tls": true,
-   "skip-cert-verify": true,
-   "servername": "xmfhlpy.com"
-  },
-  {
-   "name": "未知_VLESS-02_free-nodes",
-   "server": "196.196.148.227",
-   "port": 443,
+   "name": "伊朗+V2CROSS.COM-1",
+   "server": "151.244.213.34",
+   "port": 52014,
    "udp": true,
    "type": "vless",
-   "uuid": "2d0e52a0-2600-46a2-9b98-14ac868ce341",
+   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
    "tls": true,
    "skip-cert-verify": true,
-   "servername": "6d0d3ct.se5.h1clayd.shop",
+   "servername": "cloudflare.com",
    "reality-opts": {
-    "public-key": "N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k",
-    "short-id": "5d790b096b251cd7"
+    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+    "short-id": "d4b7e8c1a9f2b3e5"
    },
-   "client-fingerprint": "firefox",
-   "network": "tcp"
-  },
-  {
-   "name": "🇹🇷_土耳其_TUR",
-   "server": "164.5.225.111",
-   "port": 443,
-   "udp": true,
-   "type": "vless",
-   "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
-   "tls": true,
-   "skip-cert-verify": true,
-   "servername": "6eceedt.tr2.safetunn.shop",
-   "reality-opts": {
-    "public-key": "oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY",
-    "short-id": "35743ad235e9b7aa"
-   },
-   "client-fingerprint": "firefox",
+   "client-fingerprint": "random",
    "flow": "xtls-rprx-vision",
    "network": "tcp"
   }
@@ -260,23 +236,21 @@
    "proxies": [
     "🇩🇪DE_13_2.4MB/s",
     "剩余流量：23.45_GB",
+    "新西兰_V2CROSS.COM",
     "美国_加州",
-    "🇩🇪_德国_DEU_4",
-    "🇲🇽_墨西哥_MEX",
-    "🇧🇷BR_8_1.9MB/s",
-    "美国_加州-1",
     "🇩🇪_德国_DEU_3",
+    "🇲🇽_墨西哥_MEX",
+    "🇩🇪_德国_DEU_7",
+    "英国+V2CROSS.COM",
+    "伊朗+V2CROSS.COM",
     "🇩🇪_德国_DEU_6",
-    "🇮🇹_意大利_ITA",
-    "🇩🇪_德国_DEU_6-1",
-    "🇩🇪DE_6_2.1MB/s",
+    "美国_加州-1",
     "🇩🇪_德国_DEU_8",
-    "🇧🇷_BR巴西(mibei77.com_米贝节点分享)",
-    "伊朗_V2CROSS.COM",
-    "🇧🇷_巴西_BRA_12",
-    "伊朗_V2CROSS.COM-1",
+    "🇩🇪DE_6_2.1MB/s",
     "未知_VLESS-02_free-nodes",
-    "🇹🇷_土耳其_TUR"
+    "伊朗_V2CROSS.COM",
+    "🇧🇷_BR巴西(mibei77.com_米贝节点分享)",
+    "伊朗+V2CROSS.COM-1"
    ],
    "url": "https://www.gstatic.com/generate_204",
    "interval": 120,

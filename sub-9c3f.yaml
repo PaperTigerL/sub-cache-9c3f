@@ -1,6 +1,32 @@
 {
  "proxies": [
   {
+   "name": "🇩🇪_德国_DEU_15",
+   "type": "vmess",
+   "server": "151.242.31.177",
+   "port": 11371,
+   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+   "alterId": 0,
+   "cipher": "auto",
+   "udp": true,
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "xmfhlpy.com"
+  },
+  {
+   "name": "🇩🇪_德国_DEU_5",
+   "type": "vmess",
+   "server": "64.204.147.134",
+   "port": 1270,
+   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+   "alterId": 0,
+   "cipher": "auto",
+   "udp": true,
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "xmfhlpy.com"
+  },
+  {
    "name": "🇩🇪_德国_DEU_11",
    "type": "vmess",
    "server": "151.242.31.125",
@@ -27,52 +53,17 @@
    "servername": "xmfhlpy.com"
   },
   {
-   "name": "⛸️ConfigV2RayNG_",
+   "name": "剩余流量：22.61_GB",
    "type": "vmess",
-   "server": "136.176.124.8",
-   "port": 1270,
-   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+   "server": "p05.rghvf.sbs",
+   "port": 12332,
+   "uuid": "68adffea-4146-4f92-b2f9-955cd634c274",
    "alterId": 0,
    "cipher": "auto",
    "udp": true,
    "tls": true,
    "skip-cert-verify": true,
-   "servername": "xmfhlpy.com"
-  },
-  {
-   "name": "伊朗_V2CROSS.COM",
-   "type": "vmess",
-   "server": "151.242.31.177",
-   "port": 11371,
-   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-   "alterId": 0,
-   "cipher": "auto",
-   "udp": true,
-   "tls": true,
-   "skip-cert-verify": true,
-   "servername": "xmfhlpy.com"
-  },
-  {
-   "name": "爱尔兰+V2CROSS.COM",
-   "server": "108.131.254.105",
-   "port": 443,
-   "udp": true,
-   "type": "ss",
-   "cipher": "2022-blake3-chacha20-poly1305",
-   "password": "N1nfdDhh6qR5gkgv/z+AB0rU2t3zkKDM2vSWQ2kK4aU="
-  },
-  {
-   "name": "美国_加州",
-   "type": "vmess",
-   "server": "64.204.147.134",
-   "port": 1270,
-   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-   "alterId": 0,
-   "cipher": "auto",
-   "udp": true,
-   "tls": true,
-   "skip-cert-verify": true,
-   "servername": "xmfhlpy.com"
+   "servername": "gb.uniquenames.net"
   },
   {
    "name": "英国_V2CROSS.COM",
@@ -86,46 +77,6 @@
    "tls": true,
    "skip-cert-verify": true,
    "servername": "xmfhlpy.com"
-  },
-  {
-   "name": "剩余流量：23.06_GB",
-   "type": "vmess",
-   "server": "p05.rghvf.sbs",
-   "port": 12332,
-   "uuid": "68adffea-4146-4f92-b2f9-955cd634c274",
-   "alterId": 0,
-   "cipher": "auto",
-   "udp": true,
-   "tls": true,
-   "skip-cert-verify": true,
-   "servername": "gb.uniquenames.net"
-  },
-  {
-   "name": "@ConfigV2RayNG",
-   "server": "piracy-android.video-streams.org",
-   "port": 443,
-   "udp": true,
-   "type": "vless",
-   "uuid": "d2285863-72f2-4ba5-8046-21f5066877ab",
-   "tls": true,
-   "skip-cert-verify": true,
-   "servername": "piracy-android.video-streams.org",
-   "network": "ws",
-   "ws-opts": {
-    "path": "/ws",
-    "headers": {
-     "Host": "piracy-android.video-streams.org"
-    }
-   }
-  },
-  {
-   "name": "🇩🇪_德国_DEU-1",
-   "server": "108.131.254.105",
-   "port": 443,
-   "udp": true,
-   "type": "ss",
-   "cipher": "2022-blake3-chacha20-poly1305",
-   "password": "N1nfdDhh6qR5gkgv/z+AB0rU2t3zkKDM2vSWQ2kK4aU="
   },
   {
    "name": "Kansas_City_via_CDN_1",
@@ -146,38 +97,74 @@
    }
   },
   {
-   "name": "@ConfigV2RayNG-1",
-   "server": "guessable-turnpikes.cdn-content.com",
+   "name": "xray1-front-mci1-fs-ce-ws-8619c3",
+   "server": "bounded-crammed.video-streams.org",
    "port": 443,
    "udp": true,
    "type": "vless",
-   "uuid": "d2285863-72f2-4ba5-8046-21f5066877ab",
+   "uuid": "5db320bf-0092-4871-9062-83f5cd00cbe4",
    "tls": true,
    "skip-cert-verify": true,
-   "servername": "guessable-turnpikes.cdn-content.com",
+   "servername": "bounded-crammed.video-streams.org",
    "network": "ws",
    "ws-opts": {
     "path": "/ws",
     "headers": {
-     "Host": "guessable-turnpikes.cdn-content.com"
+     "Host": "bounded-crammed.video-streams.org"
     }
    }
   },
   {
-   "name": "xray2-front-mci1-fs-ce-ws-70c921",
-   "server": "minimize-evenness.cdn-content.com",
+   "name": "xray1-front-mci1-fs-ce-ws-0d6f2b",
+   "server": "grimness-backlogs.cdn-content.com",
    "port": 443,
    "udp": true,
    "type": "vless",
-   "uuid": "7797f4a9-cf0b-4e07-a496-235897575512",
+   "uuid": "5db320bf-0092-4871-9062-83f5cd00cbe4",
    "tls": true,
    "skip-cert-verify": true,
-   "servername": "minimize-evenness.cdn-content.com",
+   "servername": "grimness-backlogs.cdn-content.com",
    "network": "ws",
    "ws-opts": {
     "path": "/ws",
     "headers": {
-     "Host": "minimize-evenness.cdn-content.com"
+     "Host": "grimness-backlogs.cdn-content.com"
+    }
+   }
+  },
+  {
+   "name": "xray1-front-mci1-fs-ce-ws-50cc9d",
+   "server": "ghosts-spasm.quick-cdn.net",
+   "port": 443,
+   "udp": true,
+   "type": "vless",
+   "uuid": "5db320bf-0092-4871-9062-83f5cd00cbe4",
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "ghosts-spasm.quick-cdn.net",
+   "network": "ws",
+   "ws-opts": {
+    "path": "/ws",
+    "headers": {
+     "Host": "ghosts-spasm.quick-cdn.net"
+    }
+   }
+  },
+  {
+   "name": "俄罗斯+V2CROSS.COM",
+   "server": "sowt-analitics.me",
+   "port": 443,
+   "udp": true,
+   "type": "vless",
+   "uuid": "3825dcb0-bc7e-4c8a-832e-b6d74c98e219",
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "sowt-analitics.me",
+   "network": "ws",
+   "ws-opts": {
+    "path": "/gateway/v1/ws/4988a090b20f2c75aede7e1984d20ad9",
+    "headers": {
+     "Host": "sowt-analitics.me"
     }
    }
   }
@@ -187,19 +174,17 @@
    "name": "自动选择",
    "type": "url-test",
    "proxies": [
+    "🇩🇪_德国_DEU_15",
+    "🇩🇪_德国_DEU_5",
     "🇩🇪_德国_DEU_11",
     "🇩🇪_德国_DEU",
-    "⛸️ConfigV2RayNG_",
-    "伊朗_V2CROSS.COM",
-    "爱尔兰+V2CROSS.COM",
-    "美国_加州",
+    "剩余流量：22.61_GB",
     "英国_V2CROSS.COM",
-    "剩余流量：23.06_GB",
-    "@ConfigV2RayNG",
-    "🇩🇪_德国_DEU-1",
     "Kansas_City_via_CDN_1",
-    "@ConfigV2RayNG-1",
-    "xray2-front-mci1-fs-ce-ws-70c921"
+    "xray1-front-mci1-fs-ce-ws-8619c3",
+    "xray1-front-mci1-fs-ce-ws-0d6f2b",
+    "xray1-front-mci1-fs-ce-ws-50cc9d",
+    "俄罗斯+V2CROSS.COM"
    ],
    "url": "https://www.gstatic.com/generate_204",
    "interval": 120,

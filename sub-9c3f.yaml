@@ -1,15 +1,6 @@
 {
  "proxies": [
   {
-   "name": "🇮🇹_意大利_ITA_4",
-   "server": "202.50.253.74",
-   "port": 19999,
-   "udp": true,
-   "type": "ss",
-   "cipher": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  },
-  {
    "name": "🇮🇹_意大利_ITA_2",
    "server": "202.50.253.83",
    "port": 19999,
@@ -19,26 +10,13 @@
    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   },
   {
-   "name": "🇩🇪_德国_DEU_8",
-   "server": "47.87.178.171",
-   "port": 443,
+   "name": "🇮🇹_意大利_ITA_4",
+   "server": "202.50.253.74",
+   "port": 19999,
    "udp": true,
    "type": "ss",
-   "cipher": "2022-blake3-chacha20-poly1305",
-   "password": "qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI="
-  },
-  {
-   "name": "🇩🇪_德国_DEU_2",
-   "type": "vmess",
-   "server": "151.242.31.35",
-   "port": 1270,
-   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-   "alterId": 0,
-   "cipher": "auto",
-   "udp": true,
-   "tls": true,
-   "skip-cert-verify": true,
-   "servername": "xmfhlpy.com"
+   "cipher": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   },
   {
    "name": "🇩🇪_德国_DEU",
@@ -54,25 +32,7 @@
    "servername": "xmfhlpy.com"
   },
   {
-   "name": "🇰🇿_哈萨克斯坦_KAZ",
-   "type": "vmess",
-   "server": "89.44.193.52",
-   "port": 443,
-   "uuid": "34417210-fdd7-4168-f99f-9b68e8874a7d",
-   "alterId": 0,
-   "cipher": "auto",
-   "udp": true,
-   "tls": true,
-   "skip-cert-verify": true,
-   "servername": "89.44.193.52",
-   "network": "ws",
-   "ws-opts": {
-    "path": "/7788/secret",
-    "headers": {}
-   }
-  },
-  {
-   "name": "剩余流量：22.22_GB",
+   "name": "剩余流量：22.21_GB",
    "type": "vmess",
    "server": "p05.rghvf.sbs",
    "port": 12332,
@@ -83,15 +43,6 @@
    "tls": true,
    "skip-cert-verify": true,
    "servername": "gb.uniquenames.net"
-  },
-  {
-   "name": "🇩🇪_德国_DEU_5",
-   "server": "3.10.139.148",
-   "port": 443,
-   "udp": true,
-   "type": "ss",
-   "cipher": "2022-blake3-chacha20-poly1305",
-   "password": "Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4="
   }
  ],
  "proxy-groups": [
@@ -99,14 +50,10 @@
    "name": "自动选择",
    "type": "url-test",
    "proxies": [
-    "🇮🇹_意大利_ITA_4",
     "🇮🇹_意大利_ITA_2",
-    "🇩🇪_德国_DEU_8",
-    "🇩🇪_德国_DEU_2",
+    "🇮🇹_意大利_ITA_4",
     "🇩🇪_德国_DEU",
-    "🇰🇿_哈萨克斯坦_KAZ",
-    "剩余流量：22.22_GB",
-    "🇩🇪_德国_DEU_5"
+    "剩余流量：22.21_GB"
    ],
    "url": "https://www.gstatic.com/generate_204",
    "interval": 120,

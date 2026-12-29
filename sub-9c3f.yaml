@@ -1,81 +1,52 @@
 {
  "proxies": [
   {
-   "name": "🇩🇪DE德国丨yoyapai.com_r",
-   "server": "47.254.141.39",
+   "name": "美国+CloudFlare节点",
+   "server": "tool.toolfable.com",
+   "port": 443,
+   "udp": true,
+   "type": "vless",
+   "uuid": "9015df98-bede-40a9-a3ea-bd7b9973b48d",
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "tool.toolfable.com",
+   "network": "ws",
+   "ws-opts": {
+    "path": "/70079ed6b1a3",
+    "headers": {
+     "Host": "tool.toolfable.com"
+    }
+   }
+  },
+  {
+   "name": "法国+巴黎Amazon数据中心",
+   "server": "35.180.134.33",
    "port": 443,
    "udp": true,
    "type": "ss",
    "cipher": "2022-blake3-chacha20-poly1305",
-   "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+   "password": "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
   },
   {
-   "name": "🇩🇪_德国_DEU_7",
-   "type": "vmess",
-   "server": "64.204.147.233",
-   "port": 1270,
-   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-   "alterId": 0,
-   "cipher": "auto",
+   "name": "英国+V2CROSS.COM",
+   "server": "de2.lalibobi.online",
+   "port": 443,
    "udp": true,
+   "type": "vless",
+   "uuid": "7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa",
    "tls": true,
    "skip-cert-verify": true,
-   "servername": "xmfhlpy.com"
+   "servername": "rheinmode.rtxownerez.com",
+   "reality-opts": {
+    "public-key": "TTD2h-hUhD39pZfEOQtAjsTTR1LpN9034M2QjDSi8yE",
+    "short-id": "569eb4ca6edbd45f"
+   },
+   "client-fingerprint": "firefox",
+   "flow": "xtls-rprx-vision",
+   "network": "tcp"
   },
   {
-   "name": "🇩🇪_德国_DEU_8",
-   "type": "vmess",
-   "server": "64.204.147.80",
-   "port": 1270,
-   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-   "alterId": 0,
-   "cipher": "auto",
-   "udp": true,
-   "tls": true,
-   "skip-cert-verify": true,
-   "servername": "xmfhlpy.com"
-  },
-  {
-   "name": "伊朗_V2CROSS.COM",
-   "type": "vmess",
-   "server": "151.242.31.177",
-   "port": 11371,
-   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-   "alterId": 0,
-   "cipher": "auto",
-   "udp": true,
-   "tls": true,
-   "skip-cert-verify": true,
-   "servername": "xmfhlpy.com"
-  },
-  {
-   "name": "伊朗_V2CROSS.COM-1",
-   "type": "vmess",
-   "server": "151.242.31.125",
-   "port": 1270,
-   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-   "alterId": 0,
-   "cipher": "auto",
-   "udp": true,
-   "tls": true,
-   "skip-cert-verify": true,
-   "servername": "xmfhlpy.com"
-  },
-  {
-   "name": "🇩🇪_德国_DEU_9",
-   "type": "vmess",
-   "server": "64.204.147.98",
-   "port": 1270,
-   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-   "alterId": 0,
-   "cipher": "auto",
-   "udp": true,
-   "tls": true,
-   "skip-cert-verify": true,
-   "servername": "xmfhlpy.com"
-  },
-  {
-   "name": "剩余流量：22.39_GB",
+   "name": "剩余流量：22.32_GB",
    "type": "vmess",
    "server": "p05.rghvf.sbs",
    "port": 12332,
@@ -88,122 +59,20 @@
    "servername": "gb.uniquenames.net"
   },
   {
-   "name": "🇩🇪_德国_DEU_10",
-   "type": "vmess",
-   "server": "82.153.62.171",
-   "port": 1270,
-   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-   "alterId": 0,
-   "cipher": "auto",
-   "udp": true,
-   "tls": true,
-   "skip-cert-verify": true,
-   "servername": "xmfhlpy.com"
-  },
-  {
-   "name": "🇫🇷FR_3_1.8MB/s",
-   "server": "135.126.18.11",
-   "port": 8443,
-   "udp": true,
-   "type": "hysteria2",
-   "password": "eb2c21bf-ac84-442e-8869-c0f208ef9a4c",
-   "sni": "fr.static-s3.org",
-   "skip-cert-verify": true
-  },
-  {
-   "name": "🇸🇪_瑞典_SWE_1",
-   "server": "sw3.abyssguard.online",
-   "port": 8443,
-   "udp": true,
-   "type": "vless",
-   "uuid": "f4826dca-0f6a-4441-9a04-ec25b016eab5",
-   "tls": true,
-   "skip-cert-verify": true,
-   "servername": "sw3.abyssguard.online",
-   "flow": "xtls-rprx-vision",
-   "network": "tcp"
-  },
-  {
-   "name": "🇮🇷_伊朗_IRN_1",
-   "server": "v5p.sabermusic.ir",
-   "port": 443,
-   "udp": true,
-   "type": "vless",
-   "uuid": "eaeb9077-b90c-45e3-a52c-da847f5f86d7",
-   "tls": true,
-   "skip-cert-verify": true,
-   "servername": "v5p.sabermusic.ir",
-   "network": "tcp"
-  },
-  {
-   "name": "xray2-front-mci1-fs-ce-relay-vlesswscdn1",
-   "server": "guessable-turnpikes.cdn-content.com",
-   "port": 443,
-   "udp": true,
-   "type": "vless",
-   "uuid": "7797f4a9-cf0b-4e07-a496-235897575512",
-   "tls": true,
-   "skip-cert-verify": true,
-   "servername": "guessable-turnpikes.cdn-content.com",
-   "network": "ws",
-   "ws-opts": {
-    "path": "/ws",
-    "headers": {
-     "Host": "guessable-turnpikes.cdn-content.com"
-    }
-   }
-  },
-  {
-   "name": "US_-_zhuhai.uk_18",
-   "server": "piracy-android.video-streams.org",
+   "name": "美国+Fastly全球Anycast节点",
+   "server": "151.101.65.242",
    "port": 443,
    "udp": true,
    "type": "vless",
    "uuid": "d2285863-72f2-4ba5-8046-21f5066877ab",
    "tls": true,
    "skip-cert-verify": true,
-   "servername": "piracy-android.video-streams.org",
+   "servername": "barbered-mattocks.video-streams.org",
    "network": "ws",
    "ws-opts": {
     "path": "/ws",
     "headers": {
-     "Host": "piracy-android.video-streams.org"
-    }
-   }
-  },
-  {
-   "name": "瑞典+V2CROSS.COM",
-   "server": "piracy-android.video-streams.org",
-   "port": 443,
-   "udp": true,
-   "type": "vless",
-   "uuid": "d2285863-72f2-4ba5-8046-21f5066877ab",
-   "tls": true,
-   "skip-cert-verify": true,
-   "servername": "piracy-android.video-streams.org",
-   "network": "ws",
-   "ws-opts": {
-    "path": "/ws",
-    "headers": {
-     "Host": "piracy-android.video-streams.org"
-    }
-   }
-  },
-  {
-   "name": "xray2-front-mci1-fs-ce-ws-70c921",
-   "server": "minimize-evenness.cdn-content.com",
-   "port": 443,
-   "udp": true,
-   "type": "vless",
-   "uuid": "7797f4a9-cf0b-4e07-a496-235897575512",
-   "tls": true,
-   "skip-cert-verify": true,
-   "servername": "minimize-evenness.cdn-content.com",
-   "network": "ws",
-   "ws-opts": {
-    "path": "/ws",
-    "headers": {
-     "Host": "minimize-evenness.cdn-content.com"
+     "Host": "barbered-mattocks.video-streams.org"
     }
    }
   },
@@ -226,128 +95,20 @@
    }
   },
   {
-   "name": "瑞典+V2CROSS.COM-1",
-   "server": "imaginary-warren.video-streams.org",
+   "name": "瑞典+V2CROSS.COM",
+   "server": "sparkling-gadabout.quick-cdn.net",
    "port": 443,
    "udp": true,
    "type": "vless",
    "uuid": "d2285863-72f2-4ba5-8046-21f5066877ab",
    "tls": true,
    "skip-cert-verify": true,
-   "servername": "imaginary-warren.video-streams.org",
+   "servername": "sparkling-gadabout.quick-cdn.net",
    "network": "ws",
    "ws-opts": {
     "path": "/ws",
     "headers": {
-     "Host": "imaginary-warren.video-streams.org"
-    }
-   }
-  },
-  {
-   "name": "US_-_zhuhai.uk_11",
-   "server": "imaginary-warren.video-streams.org",
-   "port": 443,
-   "udp": true,
-   "type": "vless",
-   "uuid": "d2285863-72f2-4ba5-8046-21f5066877ab",
-   "tls": true,
-   "skip-cert-verify": true,
-   "servername": "imaginary-warren.video-streams.org",
-   "network": "ws",
-   "ws-opts": {
-    "path": "/ws",
-    "headers": {
-     "Host": "imaginary-warren.video-streams.org"
-    }
-   }
-  },
-  {
-   "name": "瑞典+V2CROSS.COM-2",
-   "server": "guessable-turnpikes.cdn-content.com",
-   "port": 443,
-   "udp": true,
-   "type": "vless",
-   "uuid": "d2285863-72f2-4ba5-8046-21f5066877ab",
-   "tls": true,
-   "skip-cert-verify": true,
-   "servername": "guessable-turnpikes.cdn-content.com",
-   "network": "ws",
-   "ws-opts": {
-    "path": "/ws",
-    "headers": {
-     "Host": "guessable-turnpikes.cdn-content.com"
-    }
-   }
-  },
-  {
-   "name": "xray2-front-mci1-fs-ce-ws-a3ee50",
-   "server": "piracy-android.video-streams.org",
-   "port": 443,
-   "udp": true,
-   "type": "vless",
-   "uuid": "7797f4a9-cf0b-4e07-a496-235897575512",
-   "tls": true,
-   "skip-cert-verify": true,
-   "servername": "piracy-android.video-streams.org",
-   "network": "ws",
-   "ws-opts": {
-    "path": "/ws",
-    "headers": {
-     "Host": "piracy-android.video-streams.org"
-    }
-   }
-  },
-  {
-   "name": "Kansas_City_via_CDN_1",
-   "server": "joyfuller-altruists.quick-cdn.net",
-   "port": 443,
-   "udp": true,
-   "type": "vless",
-   "uuid": "7797f4a9-cf0b-4e07-a496-235897575512",
-   "tls": true,
-   "skip-cert-verify": true,
-   "servername": "joyfuller-altruists.quick-cdn.net",
-   "network": "ws",
-   "ws-opts": {
-    "path": "/ws",
-    "headers": {
-     "Host": "joyfuller-altruists.quick-cdn.net"
-    }
-   }
-  },
-  {
-   "name": "US_-_zhuhai.uk_17",
-   "server": "anecdotal-part.video-streams.org",
-   "port": 443,
-   "udp": true,
-   "type": "vless",
-   "uuid": "d2285863-72f2-4ba5-8046-21f5066877ab",
-   "tls": true,
-   "skip-cert-verify": true,
-   "servername": "anecdotal-part.video-streams.org",
-   "network": "ws",
-   "ws-opts": {
-    "path": "/ws",
-    "headers": {
-     "Host": "anecdotal-part.video-streams.org"
-    }
-   }
-  },
-  {
-   "name": "xray1-front-mci1-fs-ce-ws-0d6f2b",
-   "server": "grimness-backlogs.cdn-content.com",
-   "port": 443,
-   "udp": true,
-   "type": "vless",
-   "uuid": "7797f4a9-cf0b-4e07-a496-235897575512",
-   "tls": true,
-   "skip-cert-verify": true,
-   "servername": "grimness-backlogs.cdn-content.com",
-   "network": "ws",
-   "ws-opts": {
-    "path": "/ws",
-    "headers": {
-     "Host": "grimness-backlogs.cdn-content.com"
+     "Host": "sparkling-gadabout.quick-cdn.net"
     }
    }
   },
@@ -370,20 +131,56 @@
    }
   },
   {
-   "name": "US_-_zhuhai.uk_14",
-   "server": "140.248.145.242",
+   "name": "Kansas_City_via_CDN_1",
+   "server": "joyfuller-altruists.quick-cdn.net",
+   "port": 443,
+   "udp": true,
+   "type": "vless",
+   "uuid": "7797f4a9-cf0b-4e07-a496-235897575512",
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "joyfuller-altruists.quick-cdn.net",
+   "network": "ws",
+   "ws-opts": {
+    "path": "/ws",
+    "headers": {
+     "Host": "joyfuller-altruists.quick-cdn.net"
+    }
+   }
+  },
+  {
+   "name": "xray1-front-mci1-fs-ce-ws-0d6f2b",
+   "server": "grimness-backlogs.cdn-content.com",
+   "port": 443,
+   "udp": true,
+   "type": "vless",
+   "uuid": "7797f4a9-cf0b-4e07-a496-235897575512",
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "grimness-backlogs.cdn-content.com",
+   "network": "ws",
+   "ws-opts": {
+    "path": "/ws",
+    "headers": {
+     "Host": "grimness-backlogs.cdn-content.com"
+    }
+   }
+  },
+  {
+   "name": "瑞典+V2CROSS.COM-1",
+   "server": "joyfuller-altruists.quick-cdn.net",
    "port": 443,
    "udp": true,
    "type": "vless",
    "uuid": "d2285863-72f2-4ba5-8046-21f5066877ab",
    "tls": true,
    "skip-cert-verify": true,
-   "servername": "piracy-android.video-streams.org",
+   "servername": "joyfuller-altruists.quick-cdn.net",
    "network": "ws",
    "ws-opts": {
     "path": "/ws",
     "headers": {
-     "Host": "piracy-android.video-streams.org"
+     "Host": "joyfuller-altruists.quick-cdn.net"
     }
    }
   },
@@ -406,38 +203,38 @@
    }
   },
   {
-   "name": "瑞典+V2CROSS.COM-3",
-   "server": "anecdotal-part.video-streams.org",
+   "name": "US_-_zhuhai.uk_11",
+   "server": "imaginary-warren.video-streams.org",
    "port": 443,
    "udp": true,
    "type": "vless",
    "uuid": "d2285863-72f2-4ba5-8046-21f5066877ab",
    "tls": true,
    "skip-cert-verify": true,
-   "servername": "anecdotal-part.video-streams.org",
+   "servername": "imaginary-warren.video-streams.org",
    "network": "ws",
    "ws-opts": {
     "path": "/ws",
     "headers": {
-     "Host": "anecdotal-part.video-streams.org"
+     "Host": "imaginary-warren.video-streams.org"
     }
    }
   },
   {
-   "name": "GB_-_zhuhai.uk_01",
-   "server": "201.24.113.15",
-   "port": 7443,
+   "name": "xray1-front-mci1-fs-ce-ws-50cc9d",
+   "server": "ghosts-spasm.quick-cdn.net",
+   "port": 443,
    "udp": true,
    "type": "vless",
-   "uuid": "69d4ab17-6127-4dd2-a5da-b583f29c1993",
+   "uuid": "7797f4a9-cf0b-4e07-a496-235897575512",
    "tls": true,
    "skip-cert-verify": true,
-   "servername": "rockdash113.argonaft2.online",
+   "servername": "ghosts-spasm.quick-cdn.net",
    "network": "ws",
    "ws-opts": {
-    "path": "/api",
+    "path": "/ws",
     "headers": {
-     "Host": "rockdash113.argonaft2.online"
+     "Host": "ghosts-spasm.quick-cdn.net"
     }
    }
   }
@@ -447,34 +244,20 @@
    "name": "自动选择",
    "type": "url-test",
    "proxies": [
-    "🇩🇪DE德国丨yoyapai.com_r",
-    "🇩🇪_德国_DEU_7",
-    "🇩🇪_德国_DEU_8",
-    "伊朗_V2CROSS.COM",
-    "伊朗_V2CROSS.COM-1",
-    "🇩🇪_德国_DEU_9",
-    "剩余流量：22.39_GB",
-    "🇩🇪_德国_DEU_10",
-    "🇫🇷FR_3_1.8MB/s",
-    "🇸🇪_瑞典_SWE_1",
-    "🇮🇷_伊朗_IRN_1",
-    "xray2-front-mci1-fs-ce-relay-vlesswscdn1",
-    "US_-_zhuhai.uk_18",
-    "瑞典+V2CROSS.COM",
-    "xray2-front-mci1-fs-ce-ws-70c921",
+    "美国+CloudFlare节点",
+    "法国+巴黎Amazon数据中心",
+    "英国+V2CROSS.COM",
+    "剩余流量：22.32_GB",
+    "美国+Fastly全球Anycast节点",
     "US_-_zhuhai.uk_06",
-    "瑞典+V2CROSS.COM-1",
-    "US_-_zhuhai.uk_11",
-    "瑞典+V2CROSS.COM-2",
-    "xray2-front-mci1-fs-ce-ws-a3ee50",
-    "Kansas_City_via_CDN_1",
-    "US_-_zhuhai.uk_17",
-    "xray1-front-mci1-fs-ce-ws-0d6f2b",
+    "瑞典+V2CROSS.COM",
     "xray1-front-mci1-fs-ce-ws-8619c3",
-    "US_-_zhuhai.uk_14",
+    "Kansas_City_via_CDN_1",
+    "xray1-front-mci1-fs-ce-ws-0d6f2b",
+    "瑞典+V2CROSS.COM-1",
     "xray1-front-mci1-fs-ce-relay-vlesswscdn1",
-    "瑞典+V2CROSS.COM-3",
-    "GB_-_zhuhai.uk_01"
+    "US_-_zhuhai.uk_11",
+    "xray1-front-mci1-fs-ce-ws-50cc9d"
    ],
    "url": "https://www.gstatic.com/generate_204",
    "interval": 120,

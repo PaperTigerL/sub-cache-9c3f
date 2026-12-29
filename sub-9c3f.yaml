@@ -1,52 +1,78 @@
 {
  "proxies": [
   {
-   "name": "🇩🇪DE德国丨yoyapai.com_r",
-   "server": "47.254.141.39",
+   "name": "🇮🇹_意大利_ITA_4",
+   "server": "202.50.253.74",
+   "port": 19999,
+   "udp": true,
+   "type": "ss",
+   "cipher": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "name": "🇮🇹_意大利_ITA_2",
+   "server": "202.50.253.83",
+   "port": 19999,
+   "udp": true,
+   "type": "ss",
+   "cipher": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "name": "🇩🇪_德国_DEU_8",
+   "server": "47.87.178.171",
    "port": 443,
    "udp": true,
    "type": "ss",
    "cipher": "2022-blake3-chacha20-poly1305",
-   "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+   "password": "qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI="
   },
   {
-   "name": "美国+CloudFlare节点",
-   "server": "tool.toolfable.com",
+   "name": "🇩🇪_德国_DEU_2",
+   "type": "vmess",
+   "server": "151.242.31.35",
+   "port": 1270,
+   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+   "alterId": 0,
+   "cipher": "auto",
+   "udp": true,
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "xmfhlpy.com"
+  },
+  {
+   "name": "🇩🇪_德国_DEU",
+   "type": "vmess",
+   "server": "64.204.147.62",
+   "port": 1270,
+   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+   "alterId": 0,
+   "cipher": "auto",
+   "udp": true,
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "xmfhlpy.com"
+  },
+  {
+   "name": "🇰🇿_哈萨克斯坦_KAZ",
+   "type": "vmess",
+   "server": "89.44.193.52",
    "port": 443,
+   "uuid": "34417210-fdd7-4168-f99f-9b68e8874a7d",
+   "alterId": 0,
+   "cipher": "auto",
    "udp": true,
-   "type": "vless",
-   "uuid": "9015df98-bede-40a9-a3ea-bd7b9973b48d",
    "tls": true,
    "skip-cert-verify": true,
-   "servername": "tool.toolfable.com",
+   "servername": "89.44.193.52",
    "network": "ws",
    "ws-opts": {
-    "path": "/70079ed6b1a3",
-    "headers": {
-     "Host": "tool.toolfable.com"
-    }
+    "path": "/7788/secret",
+    "headers": {}
    }
   },
   {
-   "name": "GB_-_zhuhai.uk_01",
-   "server": "201.24.113.15",
-   "port": 7443,
-   "udp": true,
-   "type": "vless",
-   "uuid": "69d4ab17-6127-4dd2-a5da-b583f29c1993",
-   "tls": true,
-   "skip-cert-verify": true,
-   "servername": "rockdash113.argonaft2.online",
-   "network": "ws",
-   "ws-opts": {
-    "path": "/api",
-    "headers": {
-     "Host": "rockdash113.argonaft2.online"
-    }
-   }
-  },
-  {
-   "name": "剩余流量：22.25_GB",
+   "name": "剩余流量：22.22_GB",
    "type": "vmess",
    "server": "p05.rghvf.sbs",
    "port": 12332,
@@ -57,6 +83,15 @@
    "tls": true,
    "skip-cert-verify": true,
    "servername": "gb.uniquenames.net"
+  },
+  {
+   "name": "🇩🇪_德国_DEU_5",
+   "server": "3.10.139.148",
+   "port": 443,
+   "udp": true,
+   "type": "ss",
+   "cipher": "2022-blake3-chacha20-poly1305",
+   "password": "Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4="
   }
  ],
  "proxy-groups": [
@@ -64,10 +99,14 @@
    "name": "自动选择",
    "type": "url-test",
    "proxies": [
-    "🇩🇪DE德国丨yoyapai.com_r",
-    "美国+CloudFlare节点",
-    "GB_-_zhuhai.uk_01",
-    "剩余流量：22.25_GB"
+    "🇮🇹_意大利_ITA_4",
+    "🇮🇹_意大利_ITA_2",
+    "🇩🇪_德国_DEU_8",
+    "🇩🇪_德国_DEU_2",
+    "🇩🇪_德国_DEU",
+    "🇰🇿_哈萨克斯坦_KAZ",
+    "剩余流量：22.22_GB",
+    "🇩🇪_德国_DEU_5"
    ],
    "url": "https://www.gstatic.com/generate_204",
    "interval": 120,

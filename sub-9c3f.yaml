@@ -1,19 +1,6 @@
 {
  "proxies": [
   {
-   "name": "🇮🇹_意大利_ITA_7",
-   "type": "vmess",
-   "server": "202.50.253.60",
-   "port": 11371,
-   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-   "alterId": 0,
-   "cipher": "auto",
-   "udp": true,
-   "tls": true,
-   "skip-cert-verify": true,
-   "servername": "xmfhlpy.com"
-  },
-  {
    "name": "剩余流量：21.36_GB",
    "type": "vmess",
    "server": "p05.rghvf.sbs",
@@ -25,6 +12,28 @@
    "tls": true,
    "skip-cert-verify": true,
    "servername": "gb.uniquenames.net"
+  },
+  {
+   "name": "🇩🇪_德国_DEU_16",
+   "server": "47.87.179.3",
+   "port": 443,
+   "udp": true,
+   "type": "ss",
+   "cipher": "2022-blake3-chacha20-poly1305",
+   "password": "qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI="
+  },
+  {
+   "name": "新西兰_V2CROSS.COM",
+   "type": "vmess",
+   "server": "202.50.253.60",
+   "port": 11371,
+   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+   "alterId": 0,
+   "cipher": "auto",
+   "udp": true,
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "xmfhlpy.com"
   },
   {
    "name": "🇩🇪_德国_DEU",
@@ -52,15 +61,6 @@
      "Host": "rockdash113.argonaft2.online"
     }
    }
-  },
-  {
-   "name": "🇩🇪_德国_DEU_16",
-   "server": "47.87.179.3",
-   "port": 443,
-   "udp": true,
-   "type": "ss",
-   "cipher": "2022-blake3-chacha20-poly1305",
-   "password": "qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI="
   }
  ],
  "proxy-groups": [
@@ -68,11 +68,11 @@
    "name": "自动选择",
    "type": "url-test",
    "proxies": [
-    "🇮🇹_意大利_ITA_7",
     "剩余流量：21.36_GB",
+    "🇩🇪_德国_DEU_16",
+    "新西兰_V2CROSS.COM",
     "🇩🇪_德国_DEU",
-    "GB_-_zhuhai.uk_01",
-    "🇩🇪_德国_DEU_16"
+    "GB_-_zhuhai.uk_01"
    ],
    "url": "https://www.gstatic.com/generate_204",
    "interval": 120,

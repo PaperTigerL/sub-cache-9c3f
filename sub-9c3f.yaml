@@ -1,106 +1,13 @@
 {
  "proxies": [
   {
-   "name": "🇮🇹_意大利_ITA_3",
-   "server": "202.50.253.83",
-   "port": 19999,
-   "udp": true,
-   "type": "ss",
-   "cipher": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  },
-  {
-   "name": "🇮🇹_意大利_ITA_4",
-   "server": "202.50.253.56",
-   "port": 19999,
-   "udp": true,
-   "type": "ss",
-   "cipher": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  },
-  {
-   "name": "🇮🇹_意大利_ITA_5",
-   "server": "202.50.253.74",
-   "port": 19999,
-   "udp": true,
-   "type": "ss",
-   "cipher": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  },
-  {
-   "name": "🇮🇹_意大利_ITA",
-   "server": "202.50.253.56",
-   "port": 19999,
-   "udp": true,
-   "type": "ss",
-   "cipher": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  },
-  {
-   "name": "🇮🇹_意大利_ITA-1",
-   "server": "202.50.253.83",
-   "port": 19999,
-   "udp": true,
-   "type": "ss",
-   "cipher": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  },
-  {
-   "name": "🇮🇹_意大利_ITA-2",
-   "server": "202.50.253.74",
-   "port": 19999,
-   "udp": true,
-   "type": "ss",
-   "cipher": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  },
-  {
-   "name": "🇩🇪_德国_DEU_2",
-   "server": "34.254.180.71",
+   "name": "爱尔兰都柏林+亚马逊云",
+   "server": "3.252.250.91",
    "port": 443,
    "udp": true,
    "type": "ss",
    "cipher": "2022-blake3-chacha20-poly1305",
-   "password": "N1nfdDhh6qR5gkgv/z+AB0rU2t3zkKDM2vSWQ2kK4aU="
-  },
-  {
-   "name": "剩余流量：21.41_GB",
-   "type": "vmess",
-   "server": "p05.rghvf.sbs",
-   "port": 12332,
-   "uuid": "68adffea-4146-4f92-b2f9-955cd634c274",
-   "alterId": 0,
-   "cipher": "auto",
-   "udp": true,
-   "tls": true,
-   "skip-cert-verify": true,
-   "servername": "gb.uniquenames.net"
-  },
-  {
-   "name": "🇮🇹_意大利_ITA_11",
-   "type": "vmess",
-   "server": "202.50.253.78",
-   "port": 11371,
-   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-   "alterId": 0,
-   "cipher": "auto",
-   "udp": true,
-   "tls": true,
-   "skip-cert-verify": true,
-   "servername": "xmfhlpy.com"
-  },
-  {
-   "name": "🇮🇹_意大利_ITA_10",
-   "type": "vmess",
-   "server": "202.50.253.87",
-   "port": 11371,
-   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-   "alterId": 0,
-   "cipher": "auto",
-   "udp": true,
-   "tls": true,
-   "skip-cert-verify": true,
-   "servername": "xmfhlpy.com"
+   "password": "baBXuW0Z8T38K2Hk7a8LV5kVNX2Shpgqo5mUFJ3bFa4="
   },
   {
    "name": "🇮🇹_意大利_ITA_7",
@@ -116,10 +23,10 @@
    "servername": "xmfhlpy.com"
   },
   {
-   "name": "🇩🇪_德国_DEU_7",
+   "name": "新西兰_V2CROSS.COM",
    "type": "vmess",
-   "server": "151.242.31.35",
-   "port": 1270,
+   "server": "202.50.253.87",
+   "port": 11371,
    "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
    "alterId": 0,
    "cipher": "auto",
@@ -129,27 +36,17 @@
    "servername": "xmfhlpy.com"
   },
   {
-   "name": "🇩🇪_德国_DEU_11",
+   "name": "剩余流量：21.41_GB",
    "type": "vmess",
-   "server": "64.204.147.62",
-   "port": 1270,
-   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+   "server": "p05.rghvf.sbs",
+   "port": 12332,
+   "uuid": "68adffea-4146-4f92-b2f9-955cd634c274",
    "alterId": 0,
    "cipher": "auto",
    "udp": true,
    "tls": true,
    "skip-cert-verify": true,
-   "servername": "xmfhlpy.com"
-  },
-  {
-   "name": "🇫🇷_法国_FRA_2",
-   "server": "135.126.18.11",
-   "port": 8443,
-   "udp": true,
-   "type": "hysteria2",
-   "password": "eb2c21bf-ac84-442e-8869-c0f208ef9a4c",
-   "sni": "fr.static-s3.org",
-   "skip-cert-verify": true
+   "servername": "gb.uniquenames.net"
   }
  ],
  "proxy-groups": [
@@ -157,20 +54,10 @@
    "name": "自动选择",
    "type": "url-test",
    "proxies": [
-    "🇮🇹_意大利_ITA_3",
-    "🇮🇹_意大利_ITA_4",
-    "🇮🇹_意大利_ITA_5",
-    "🇮🇹_意大利_ITA",
-    "🇮🇹_意大利_ITA-1",
-    "🇮🇹_意大利_ITA-2",
-    "🇩🇪_德国_DEU_2",
-    "剩余流量：21.41_GB",
-    "🇮🇹_意大利_ITA_11",
-    "🇮🇹_意大利_ITA_10",
+    "爱尔兰都柏林+亚马逊云",
     "🇮🇹_意大利_ITA_7",
-    "🇩🇪_德国_DEU_7",
-    "🇩🇪_德国_DEU_11",
-    "🇫🇷_法国_FRA_2"
+    "新西兰_V2CROSS.COM",
+    "剩余流量：21.41_GB"
    ],
    "url": "https://www.gstatic.com/generate_204",
    "interval": 120,

@@ -1,7 +1,7 @@
 {
  "proxies": [
   {
-   "name": "🇮🇹_意大利_ITA_2",
+   "name": "🇮🇹_意大利_ITA_3",
    "server": "202.50.253.83",
    "port": 19999,
    "udp": true,
@@ -11,6 +11,24 @@
   },
   {
    "name": "🇮🇹_意大利_ITA_4",
+   "server": "202.50.253.56",
+   "port": 19999,
+   "udp": true,
+   "type": "ss",
+   "cipher": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "name": "🇮🇹_意大利_ITA",
+   "server": "202.50.253.83",
+   "port": 19999,
+   "udp": true,
+   "type": "ss",
+   "cipher": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "name": "🇮🇹_意大利_ITA-1",
    "server": "202.50.253.74",
    "port": 19999,
    "udp": true,
@@ -19,7 +37,60 @@
    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   },
   {
-   "name": "🇩🇪_德国_DEU",
+   "name": "🇮🇹_意大利_ITA_5",
+   "server": "202.50.253.74",
+   "port": 19999,
+   "udp": true,
+   "type": "ss",
+   "cipher": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "name": "🇮🇹_意大利_ITA-2",
+   "server": "202.50.253.56",
+   "port": 19999,
+   "udp": true,
+   "type": "ss",
+   "cipher": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "name": "🇩🇪_德国_DEU_2",
+   "server": "34.254.180.71",
+   "port": 443,
+   "udp": true,
+   "type": "ss",
+   "cipher": "2022-blake3-chacha20-poly1305",
+   "password": "N1nfdDhh6qR5gkgv/z+AB0rU2t3zkKDM2vSWQ2kK4aU="
+  },
+  {
+   "name": "🇮🇹_意大利_ITA_7",
+   "type": "vmess",
+   "server": "202.50.253.60",
+   "port": 11371,
+   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+   "alterId": 0,
+   "cipher": "auto",
+   "udp": true,
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "xmfhlpy.com"
+  },
+  {
+   "name": "🇮🇹_意大利_ITA_11",
+   "type": "vmess",
+   "server": "202.50.253.78",
+   "port": 11371,
+   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+   "alterId": 0,
+   "cipher": "auto",
+   "udp": true,
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "xmfhlpy.com"
+  },
+  {
+   "name": "🇩🇪_德国_DEU_11",
    "type": "vmess",
    "server": "64.204.147.62",
    "port": 1270,
@@ -32,7 +103,33 @@
    "servername": "xmfhlpy.com"
   },
   {
-   "name": "剩余流量：22.21_GB",
+   "name": "🇮🇹_意大利_ITA_10",
+   "type": "vmess",
+   "server": "202.50.253.87",
+   "port": 11371,
+   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+   "alterId": 0,
+   "cipher": "auto",
+   "udp": true,
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "xmfhlpy.com"
+  },
+  {
+   "name": "🇩🇪_德国_DEU_7",
+   "type": "vmess",
+   "server": "151.242.31.35",
+   "port": 1270,
+   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+   "alterId": 0,
+   "cipher": "auto",
+   "udp": true,
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "xmfhlpy.com"
+  },
+  {
+   "name": "剩余流量：21.41_GB",
    "type": "vmess",
    "server": "p05.rghvf.sbs",
    "port": 12332,
@@ -43,6 +140,16 @@
    "tls": true,
    "skip-cert-verify": true,
    "servername": "gb.uniquenames.net"
+  },
+  {
+   "name": "🇫🇷_法国_FRA_2",
+   "server": "135.126.18.11",
+   "port": 8443,
+   "udp": true,
+   "type": "hysteria2",
+   "password": "eb2c21bf-ac84-442e-8869-c0f208ef9a4c",
+   "sni": "fr.static-s3.org",
+   "skip-cert-verify": true
   }
  ],
  "proxy-groups": [
@@ -50,10 +157,20 @@
    "name": "自动选择",
    "type": "url-test",
    "proxies": [
-    "🇮🇹_意大利_ITA_2",
+    "🇮🇹_意大利_ITA_3",
     "🇮🇹_意大利_ITA_4",
-    "🇩🇪_德国_DEU",
-    "剩余流量：22.21_GB"
+    "🇮🇹_意大利_ITA",
+    "🇮🇹_意大利_ITA-1",
+    "🇮🇹_意大利_ITA_5",
+    "🇮🇹_意大利_ITA-2",
+    "🇩🇪_德国_DEU_2",
+    "🇮🇹_意大利_ITA_7",
+    "🇮🇹_意大利_ITA_11",
+    "🇩🇪_德国_DEU_11",
+    "🇮🇹_意大利_ITA_10",
+    "🇩🇪_德国_DEU_7",
+    "剩余流量：21.41_GB",
+    "🇫🇷_法国_FRA_2"
    ],
    "url": "https://www.gstatic.com/generate_204",
    "interval": 120,

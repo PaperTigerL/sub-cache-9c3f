@@ -19,24 +19,6 @@
    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   },
   {
-   "name": "🇮🇹_意大利_ITA",
-   "server": "202.50.253.83",
-   "port": 19999,
-   "udp": true,
-   "type": "ss",
-   "cipher": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  },
-  {
-   "name": "🇮🇹_意大利_ITA-1",
-   "server": "202.50.253.74",
-   "port": 19999,
-   "udp": true,
-   "type": "ss",
-   "cipher": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  },
-  {
    "name": "🇮🇹_意大利_ITA_5",
    "server": "202.50.253.74",
    "port": 19999,
@@ -46,8 +28,26 @@
    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   },
   {
-   "name": "🇮🇹_意大利_ITA-2",
+   "name": "🇮🇹_意大利_ITA",
    "server": "202.50.253.56",
+   "port": 19999,
+   "udp": true,
+   "type": "ss",
+   "cipher": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "name": "🇮🇹_意大利_ITA-1",
+   "server": "202.50.253.83",
+   "port": 19999,
+   "udp": true,
+   "type": "ss",
+   "cipher": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  },
+  {
+   "name": "🇮🇹_意大利_ITA-2",
+   "server": "202.50.253.74",
    "port": 19999,
    "udp": true,
    "type": "ss",
@@ -64,17 +64,17 @@
    "password": "N1nfdDhh6qR5gkgv/z+AB0rU2t3zkKDM2vSWQ2kK4aU="
   },
   {
-   "name": "🇮🇹_意大利_ITA_7",
+   "name": "剩余流量：21.41_GB",
    "type": "vmess",
-   "server": "202.50.253.60",
-   "port": 11371,
-   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+   "server": "p05.rghvf.sbs",
+   "port": 12332,
+   "uuid": "68adffea-4146-4f92-b2f9-955cd634c274",
    "alterId": 0,
    "cipher": "auto",
    "udp": true,
    "tls": true,
    "skip-cert-verify": true,
-   "servername": "xmfhlpy.com"
+   "servername": "gb.uniquenames.net"
   },
   {
    "name": "🇮🇹_意大利_ITA_11",
@@ -90,10 +90,10 @@
    "servername": "xmfhlpy.com"
   },
   {
-   "name": "🇩🇪_德国_DEU_11",
+   "name": "🇮🇹_意大利_ITA_10",
    "type": "vmess",
-   "server": "64.204.147.62",
-   "port": 1270,
+   "server": "202.50.253.87",
+   "port": 11371,
    "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
    "alterId": 0,
    "cipher": "auto",
@@ -103,9 +103,9 @@
    "servername": "xmfhlpy.com"
   },
   {
-   "name": "🇮🇹_意大利_ITA_10",
+   "name": "🇮🇹_意大利_ITA_7",
    "type": "vmess",
-   "server": "202.50.253.87",
+   "server": "202.50.253.60",
    "port": 11371,
    "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
    "alterId": 0,
@@ -129,17 +129,17 @@
    "servername": "xmfhlpy.com"
   },
   {
-   "name": "剩余流量：21.41_GB",
+   "name": "🇩🇪_德国_DEU_11",
    "type": "vmess",
-   "server": "p05.rghvf.sbs",
-   "port": 12332,
-   "uuid": "68adffea-4146-4f92-b2f9-955cd634c274",
+   "server": "64.204.147.62",
+   "port": 1270,
+   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
    "alterId": 0,
    "cipher": "auto",
    "udp": true,
    "tls": true,
    "skip-cert-verify": true,
-   "servername": "gb.uniquenames.net"
+   "servername": "xmfhlpy.com"
   },
   {
    "name": "🇫🇷_法国_FRA_2",
@@ -159,17 +159,17 @@
    "proxies": [
     "🇮🇹_意大利_ITA_3",
     "🇮🇹_意大利_ITA_4",
+    "🇮🇹_意大利_ITA_5",
     "🇮🇹_意大利_ITA",
     "🇮🇹_意大利_ITA-1",
-    "🇮🇹_意大利_ITA_5",
     "🇮🇹_意大利_ITA-2",
     "🇩🇪_德国_DEU_2",
-    "🇮🇹_意大利_ITA_7",
-    "🇮🇹_意大利_ITA_11",
-    "🇩🇪_德国_DEU_11",
-    "🇮🇹_意大利_ITA_10",
-    "🇩🇪_德国_DEU_7",
     "剩余流量：21.41_GB",
+    "🇮🇹_意大利_ITA_11",
+    "🇮🇹_意大利_ITA_10",
+    "🇮🇹_意大利_ITA_7",
+    "🇩🇪_德国_DEU_7",
+    "🇩🇪_德国_DEU_11",
     "🇫🇷_法国_FRA_2"
    ],
    "url": "https://www.gstatic.com/generate_204",

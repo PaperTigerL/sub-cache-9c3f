@@ -1,24 +1,6 @@
 {
  "proxies": [
   {
-   "name": "🇩🇪DE_3_4.3MB/s",
-   "server": "108.129.248.177",
-   "port": 443,
-   "udp": true,
-   "type": "ss",
-   "cipher": "2022-blake3-chacha20-poly1305",
-   "password": "7AzUzgElI3AdOBdWqALZ8iUzJHSxGHBx3lr3MH32CFk="
-  },
-  {
-   "name": "🇩🇪DE_4_1.9MB/s",
-   "server": "34.245.193.127",
-   "port": 443,
-   "udp": true,
-   "type": "ss",
-   "cipher": "2022-blake3-chacha20-poly1305",
-   "password": "crQ/u2yhYOftKw1W41dny4lMF2Zhsb31kBK3OgaNCd8="
-  },
-  {
    "name": "🇳🇱_荷兰_NLD_6",
    "server": "a-3f5364904830.cuivert.ir",
    "port": 443,
@@ -28,7 +10,16 @@
    "password": "gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo"
   },
   {
-   "name": "剩余流量：20.78_GB",
+   "name": "🇩🇪DE_3_4.3MB/s",
+   "server": "108.129.248.177",
+   "port": 443,
+   "udp": true,
+   "type": "ss",
+   "cipher": "2022-blake3-chacha20-poly1305",
+   "password": "7AzUzgElI3AdOBdWqALZ8iUzJHSxGHBx3lr3MH32CFk="
+  },
+  {
+   "name": "剩余流量：20.55_GB",
    "type": "vmess",
    "server": "p05.rghvf.sbs",
    "port": 12332,
@@ -39,6 +30,15 @@
    "tls": true,
    "skip-cert-verify": true,
    "servername": "gb.uniquenames.net"
+  },
+  {
+   "name": "爱尔兰+V2CROSS.COM",
+   "server": "108.129.248.177",
+   "port": 443,
+   "udp": true,
+   "type": "ss",
+   "cipher": "2022-blake3-chacha20-poly1305",
+   "password": "7AzUzgElI3AdOBdWqALZ8iUzJHSxGHBx3lr3MH32CFk="
   }
  ],
  "proxy-groups": [
@@ -46,10 +46,10 @@
    "name": "自动选择",
    "type": "url-test",
    "proxies": [
-    "🇩🇪DE_3_4.3MB/s",
-    "🇩🇪DE_4_1.9MB/s",
     "🇳🇱_荷兰_NLD_6",
-    "剩余流量：20.78_GB"
+    "🇩🇪DE_3_4.3MB/s",
+    "剩余流量：20.55_GB",
+    "爱尔兰+V2CROSS.COM"
    ],
    "url": "https://www.gstatic.com/generate_204",
    "interval": 120,

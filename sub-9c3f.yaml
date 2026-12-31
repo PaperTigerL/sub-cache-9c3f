@@ -1,7 +1,7 @@
 {
  "proxies": [
   {
-   "name": "🇩🇪_德国_DEU",
+   "name": "香港+阿里云",
    "server": "47.87.181.176",
    "port": 443,
    "udp": true,
@@ -10,7 +10,7 @@
    "password": "qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI="
   },
   {
-   "name": "🇩🇪_德国_DEU_4",
+   "name": "🇩🇪_德国_DEU",
    "server": "47.87.181.176",
    "port": 443,
    "udp": true,
@@ -28,20 +28,7 @@
    "password": "gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo"
   },
   {
-   "name": "🇮🇹_意大利_ITA",
-   "type": "vmess",
-   "server": "202.50.253.60",
-   "port": 11371,
-   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-   "alterId": 0,
-   "cipher": "auto",
-   "udp": true,
-   "tls": true,
-   "skip-cert-verify": true,
-   "servername": "xmfhlpy.com"
-  },
-  {
-   "name": "剩余流量：21.02_GB",
+   "name": "剩余流量：20.99_GB",
    "type": "vmess",
    "server": "p05.rghvf.sbs",
    "port": 12332,
@@ -66,22 +53,42 @@
    "network": "tcp"
   },
   {
-   "name": "🇩🇪_德国_DEU_1",
-   "server": "47.87.184.48",
-   "port": 443,
+   "name": "GB_-_zhuhai.uk_01",
+   "server": "201.24.113.15",
+   "port": 7443,
    "udp": true,
-   "type": "ss",
-   "cipher": "2022-blake3-chacha20-poly1305",
-   "password": "qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI="
+   "type": "vless",
+   "uuid": "69d4ab17-6127-4dd2-a5da-b583f29c1993",
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "rockdash113.argonaft2.online",
+   "network": "ws",
+   "ws-opts": {
+    "path": "/api",
+    "headers": {
+     "Host": "rockdash113.argonaft2.online"
+    }
+   }
   },
   {
-   "name": "🇩🇪_德国_DEU-1",
-   "server": "47.87.184.48",
+   "name": "以色列+V2CROSS.COM",
+   "server": "79.182.39.16",
    "port": 443,
    "udp": true,
-   "type": "ss",
-   "cipher": "2022-blake3-chacha20-poly1305",
-   "password": "qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI="
+   "type": "vless",
+   "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "15b171g.nl7.h1clayd.click",
+   "reality-opts": {
+    "public-key": "zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE",
+    "short-id": "50a749f0eccb628c"
+   },
+   "client-fingerprint": "firefox",
+   "network": "grpc",
+   "grpc-opts": {
+    "grpc-service-name": "5b79e8a94241"
+   }
   }
  ],
  "proxy-groups": [
@@ -89,14 +96,13 @@
    "name": "自动选择",
    "type": "url-test",
    "proxies": [
+    "香港+阿里云",
     "🇩🇪_德国_DEU",
-    "🇩🇪_德国_DEU_4",
     "🇳🇱_荷兰_NLD_6",
-    "🇮🇹_意大利_ITA",
-    "剩余流量：21.02_GB",
+    "剩余流量：20.99_GB",
     "🇫🇮_www.v2nodes.com_vless-FI-1..._2",
-    "🇩🇪_德国_DEU_1",
-    "🇩🇪_德国_DEU-1"
+    "GB_-_zhuhai.uk_01",
+    "以色列+V2CROSS.COM"
    ],
    "url": "https://www.gstatic.com/generate_204",
    "interval": 120,

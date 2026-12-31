@@ -1,15 +1,6 @@
 {
  "proxies": [
   {
-   "name": "🇩🇪_德国_DEU",
-   "server": "47.87.181.176",
-   "port": 443,
-   "udp": true,
-   "type": "ss",
-   "cipher": "2022-blake3-chacha20-poly1305",
-   "password": "qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI="
-  },
-  {
    "name": "🇳🇱_荷兰_NLD_6",
    "server": "a-3f5364904830.cuivert.ir",
    "port": 443,
@@ -19,7 +10,25 @@
    "password": "gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo"
   },
   {
-   "name": "剩余流量：20.97_GB",
+   "name": "🇩🇪DE_3_4.3MB/s",
+   "server": "108.129.248.177",
+   "port": 443,
+   "udp": true,
+   "type": "ss",
+   "cipher": "2022-blake3-chacha20-poly1305",
+   "password": "7AzUzgElI3AdOBdWqALZ8iUzJHSxGHBx3lr3MH32CFk="
+  },
+  {
+   "name": "🇩🇪DE_4_1.9MB/s",
+   "server": "34.245.193.127",
+   "port": 443,
+   "udp": true,
+   "type": "ss",
+   "cipher": "2022-blake3-chacha20-poly1305",
+   "password": "crQ/u2yhYOftKw1W41dny4lMF2Zhsb31kBK3OgaNCd8="
+  },
+  {
+   "name": "剩余流量：20.81_GB",
    "type": "vmess",
    "server": "p05.rghvf.sbs",
    "port": 12332,
@@ -32,13 +41,13 @@
    "servername": "gb.uniquenames.net"
   },
   {
-   "name": "🇩🇪_德国_DEU_4",
-   "server": "47.87.181.176",
+   "name": "爱尔兰+都柏林Amazon数据中心",
+   "server": "34.245.193.127",
    "port": 443,
    "udp": true,
    "type": "ss",
    "cipher": "2022-blake3-chacha20-poly1305",
-   "password": "qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI="
+   "password": "crQ/u2yhYOftKw1W41dny4lMF2Zhsb31kBK3OgaNCd8="
   }
  ],
  "proxy-groups": [
@@ -46,10 +55,11 @@
    "name": "自动选择",
    "type": "url-test",
    "proxies": [
-    "🇩🇪_德国_DEU",
     "🇳🇱_荷兰_NLD_6",
-    "剩余流量：20.97_GB",
-    "🇩🇪_德国_DEU_4"
+    "🇩🇪DE_3_4.3MB/s",
+    "🇩🇪DE_4_1.9MB/s",
+    "剩余流量：20.81_GB",
+    "爱尔兰+都柏林Amazon数据中心"
    ],
    "url": "https://www.gstatic.com/generate_204",
    "interval": 120,

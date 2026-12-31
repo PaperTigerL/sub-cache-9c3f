@@ -1,7 +1,7 @@
 {
  "proxies": [
   {
-   "name": "香港+阿里云",
+   "name": "🇩🇪_德国_DEU",
    "server": "47.87.181.176",
    "port": 443,
    "udp": true,
@@ -10,13 +10,13 @@
    "password": "qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI="
   },
   {
-   "name": "🇩🇪_德国_DEU",
-   "server": "47.87.181.176",
+   "name": "爱尔兰+V2CROSS.COM",
+   "server": "108.129.248.177",
    "port": 443,
    "udp": true,
    "type": "ss",
    "cipher": "2022-blake3-chacha20-poly1305",
-   "password": "qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI="
+   "password": "7AzUzgElI3AdOBdWqALZ8iUzJHSxGHBx3lr3MH32CFk="
   },
   {
    "name": "🇳🇱_荷兰_NLD_6",
@@ -41,16 +41,13 @@
    "servername": "gb.uniquenames.net"
   },
   {
-   "name": "🇫🇮_www.v2nodes.com_vless-FI-1..._2",
-   "server": "f-input-1.kryvento.ir",
+   "name": "香港+阿里云",
+   "server": "47.87.181.176",
    "port": 443,
    "udp": true,
-   "type": "vless",
-   "uuid": "f45a9021-3ce4-419b-9c43-c1f1703ee168",
-   "tls": true,
-   "skip-cert-verify": true,
-   "servername": "f-output-1.kryvento.ir",
-   "network": "tcp"
+   "type": "ss",
+   "cipher": "2022-blake3-chacha20-poly1305",
+   "password": "qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI="
   },
   {
    "name": "GB_-_zhuhai.uk_01",
@@ -69,26 +66,6 @@
      "Host": "rockdash113.argonaft2.online"
     }
    }
-  },
-  {
-   "name": "以色列+V2CROSS.COM",
-   "server": "79.182.39.16",
-   "port": 443,
-   "udp": true,
-   "type": "vless",
-   "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
-   "tls": true,
-   "skip-cert-verify": true,
-   "servername": "15b171g.nl7.h1clayd.click",
-   "reality-opts": {
-    "public-key": "zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE",
-    "short-id": "50a749f0eccb628c"
-   },
-   "client-fingerprint": "firefox",
-   "network": "grpc",
-   "grpc-opts": {
-    "grpc-service-name": "5b79e8a94241"
-   }
   }
  ],
  "proxy-groups": [
@@ -96,13 +73,12 @@
    "name": "自动选择",
    "type": "url-test",
    "proxies": [
-    "香港+阿里云",
     "🇩🇪_德国_DEU",
+    "爱尔兰+V2CROSS.COM",
     "🇳🇱_荷兰_NLD_6",
     "剩余流量：20.99_GB",
-    "🇫🇮_www.v2nodes.com_vless-FI-1..._2",
-    "GB_-_zhuhai.uk_01",
-    "以色列+V2CROSS.COM"
+    "香港+阿里云",
+    "GB_-_zhuhai.uk_01"
    ],
    "url": "https://www.gstatic.com/generate_204",
    "interval": 120,

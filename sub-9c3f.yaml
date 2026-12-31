@@ -10,15 +10,6 @@
    "password": "qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI="
   },
   {
-   "name": "爱尔兰+V2CROSS.COM",
-   "server": "108.129.248.177",
-   "port": 443,
-   "udp": true,
-   "type": "ss",
-   "cipher": "2022-blake3-chacha20-poly1305",
-   "password": "7AzUzgElI3AdOBdWqALZ8iUzJHSxGHBx3lr3MH32CFk="
-  },
-  {
    "name": "🇳🇱_荷兰_NLD_6",
    "server": "a-3f5364904830.cuivert.ir",
    "port": 443,
@@ -28,7 +19,7 @@
    "password": "gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo"
   },
   {
-   "name": "剩余流量：20.99_GB",
+   "name": "剩余流量：20.97_GB",
    "type": "vmess",
    "server": "p05.rghvf.sbs",
    "port": 12332,
@@ -41,31 +32,13 @@
    "servername": "gb.uniquenames.net"
   },
   {
-   "name": "香港+阿里云",
+   "name": "🇩🇪_德国_DEU_4",
    "server": "47.87.181.176",
    "port": 443,
    "udp": true,
    "type": "ss",
    "cipher": "2022-blake3-chacha20-poly1305",
    "password": "qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI="
-  },
-  {
-   "name": "GB_-_zhuhai.uk_01",
-   "server": "201.24.113.15",
-   "port": 7443,
-   "udp": true,
-   "type": "vless",
-   "uuid": "69d4ab17-6127-4dd2-a5da-b583f29c1993",
-   "tls": true,
-   "skip-cert-verify": true,
-   "servername": "rockdash113.argonaft2.online",
-   "network": "ws",
-   "ws-opts": {
-    "path": "/api",
-    "headers": {
-     "Host": "rockdash113.argonaft2.online"
-    }
-   }
   }
  ],
  "proxy-groups": [
@@ -74,11 +47,9 @@
    "type": "url-test",
    "proxies": [
     "🇩🇪_德国_DEU",
-    "爱尔兰+V2CROSS.COM",
     "🇳🇱_荷兰_NLD_6",
-    "剩余流量：20.99_GB",
-    "香港+阿里云",
-    "GB_-_zhuhai.uk_01"
+    "剩余流量：20.97_GB",
+    "🇩🇪_德国_DEU_4"
    ],
    "url": "https://www.gstatic.com/generate_204",
    "interval": 120,

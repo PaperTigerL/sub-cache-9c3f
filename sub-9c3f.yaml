@@ -1,111 +1,30 @@
 {
  "proxies": [
   {
-   "name": "xray2-front-mci1-fs-ce-relay-vlesswscdn1",
-   "server": "guessable-turnpikes.cdn-content.com",
+   "name": "🇺🇸US_27_4.0MB/s",
+   "server": "216.167.38.175",
    "port": 443,
    "udp": true,
-   "type": "vless",
-   "uuid": "7797f4a9-cf0b-4e07-a496-235897575512",
-   "tls": true,
+   "type": "trojan",
+   "password": "dc59711e-f5c9-4c4f-a5e7-502a0c785561",
+   "sni": "216-167-38-175.sslip.io",
    "skip-cert-verify": true,
-   "servername": "guessable-turnpikes.cdn-content.com",
-   "network": "ws",
-   "ws-opts": {
-    "path": "/ws",
-    "headers": {
-     "Host": "guessable-turnpikes.cdn-content.com"
-    }
-   }
+   "tls": true
   },
   {
-   "name": "xray1-front-mci1-fs-ce-ws-50cc9d",
-   "server": "ghosts-spasm.quick-cdn.net",
-   "port": 443,
+   "name": "DE_-_zhuhai.uk_01",
+   "server": "48.102.236.10",
+   "port": 2083,
    "udp": true,
    "type": "vless",
-   "uuid": "5db320bf-0092-4871-9062-83f5cd00cbe4",
+   "uuid": "e0e7d2a0-e6a7-4d36-9d47-9c294ee7f072",
    "tls": true,
    "skip-cert-verify": true,
-   "servername": "ghosts-spasm.quick-cdn.net",
+   "servername": "speedtestmark.com",
    "network": "ws",
    "ws-opts": {
-    "path": "/ws",
-    "headers": {
-     "Host": "ghosts-spasm.quick-cdn.net"
-    }
-   }
-  },
-  {
-   "name": "Kansas_City_via_CDN_1",
-   "server": "guessable-turnpikes.cdn-content.com",
-   "port": 443,
-   "udp": true,
-   "type": "vless",
-   "uuid": "62cd6e5a-f41a-462a-8df9-31ab0ef75e46",
-   "tls": true,
-   "skip-cert-verify": true,
-   "servername": "guessable-turnpikes.cdn-content.com",
-   "network": "ws",
-   "ws-opts": {
-    "path": "/ws",
-    "headers": {
-     "Host": "guessable-turnpikes.cdn-content.com"
-    }
-   }
-  },
-  {
-   "name": "xray2-front-mci1-fs-ce-ws-70c921",
-   "server": "minimize-evenness.cdn-content.com",
-   "port": 443,
-   "udp": true,
-   "type": "vless",
-   "uuid": "5db320bf-0092-4871-9062-83f5cd00cbe4",
-   "tls": true,
-   "skip-cert-verify": true,
-   "servername": "minimize-evenness.cdn-content.com",
-   "network": "ws",
-   "ws-opts": {
-    "path": "/ws",
-    "headers": {
-     "Host": "minimize-evenness.cdn-content.com"
-    }
-   }
-  },
-  {
-   "name": "xray2-front-mci1-fs-ce-relay-vlesswscdn1-1",
-   "server": "guessable-turnpikes.cdn-content.com",
-   "port": 443,
-   "udp": true,
-   "type": "vless",
-   "uuid": "5db320bf-0092-4871-9062-83f5cd00cbe4",
-   "tls": true,
-   "skip-cert-verify": true,
-   "servername": "guessable-turnpikes.cdn-content.com",
-   "network": "ws",
-   "ws-opts": {
-    "path": "/ws",
-    "headers": {
-     "Host": "guessable-turnpikes.cdn-content.com"
-    }
-   }
-  },
-  {
-   "name": "xray1-front-mci1-fs-ce-ws-50cc9d-1",
-   "server": "ghosts-spasm.quick-cdn.net",
-   "port": 443,
-   "udp": true,
-   "type": "vless",
-   "uuid": "7797f4a9-cf0b-4e07-a496-235897575512",
-   "tls": true,
-   "skip-cert-verify": true,
-   "servername": "ghosts-spasm.quick-cdn.net",
-   "network": "ws",
-   "ws-opts": {
-    "path": "/ws",
-    "headers": {
-     "Host": "ghosts-spasm.quick-cdn.net"
-    }
+    "path": "/vless-ws",
+    "headers": {}
    }
   },
   {
@@ -114,7 +33,7 @@
    "port": 443,
    "udp": true,
    "type": "vless",
-   "uuid": "7797f4a9-cf0b-4e07-a496-235897575512",
+   "uuid": "5db320bf-0092-4871-9062-83f5cd00cbe4",
    "tls": true,
    "skip-cert-verify": true,
    "servername": "piracy-android.video-streams.org",
@@ -123,96 +42,6 @@
     "path": "/ws",
     "headers": {
      "Host": "piracy-android.video-streams.org"
-    }
-   }
-  },
-  {
-   "name": "xray1-front-mci1-fs-ce-ws-8619c3",
-   "server": "bounded-crammed.video-streams.org",
-   "port": 443,
-   "udp": true,
-   "type": "vless",
-   "uuid": "7797f4a9-cf0b-4e07-a496-235897575512",
-   "tls": true,
-   "skip-cert-verify": true,
-   "servername": "bounded-crammed.video-streams.org",
-   "network": "ws",
-   "ws-opts": {
-    "path": "/ws",
-    "headers": {
-     "Host": "bounded-crammed.video-streams.org"
-    }
-   }
-  },
-  {
-   "name": "Kansas_City_via_CDN_2",
-   "server": "fleetest-surfboard.video-streams.org",
-   "port": 443,
-   "udp": true,
-   "type": "vless",
-   "uuid": "62cd6e5a-f41a-462a-8df9-31ab0ef75e46",
-   "tls": true,
-   "skip-cert-verify": true,
-   "servername": "fleetest-surfboard.video-streams.org",
-   "network": "ws",
-   "ws-opts": {
-    "path": "/ws",
-    "headers": {
-     "Host": "fleetest-surfboard.video-streams.org"
-    }
-   }
-  },
-  {
-   "name": "xray2-front-mci1-fs-ce-ws-70c921-1",
-   "server": "minimize-evenness.cdn-content.com",
-   "port": 443,
-   "udp": true,
-   "type": "vless",
-   "uuid": "7797f4a9-cf0b-4e07-a496-235897575512",
-   "tls": true,
-   "skip-cert-verify": true,
-   "servername": "minimize-evenness.cdn-content.com",
-   "network": "ws",
-   "ws-opts": {
-    "path": "/ws",
-    "headers": {
-     "Host": "minimize-evenness.cdn-content.com"
-    }
-   }
-  },
-  {
-   "name": "xray1-front-mci1-fs-ce-ws-0d6f2b",
-   "server": "grimness-backlogs.cdn-content.com",
-   "port": 443,
-   "udp": true,
-   "type": "vless",
-   "uuid": "5db320bf-0092-4871-9062-83f5cd00cbe4",
-   "tls": true,
-   "skip-cert-verify": true,
-   "servername": "grimness-backlogs.cdn-content.com",
-   "network": "ws",
-   "ws-opts": {
-    "path": "/ws",
-    "headers": {
-     "Host": "grimness-backlogs.cdn-content.com"
-    }
-   }
-  },
-  {
-   "name": "Kansas_City_via_CDN_1-1",
-   "server": "joyfuller-altruists.quick-cdn.net",
-   "port": 443,
-   "udp": true,
-   "type": "vless",
-   "uuid": "a3108d14-1f45-4f82-bb36-e2c41bdab527",
-   "tls": true,
-   "skip-cert-verify": true,
-   "servername": "joyfuller-altruists.quick-cdn.net",
-   "network": "ws",
-   "ws-opts": {
-    "path": "/ws",
-    "headers": {
-     "Host": "joyfuller-altruists.quick-cdn.net"
     }
    }
   },
@@ -235,38 +64,20 @@
    }
   },
   {
-   "name": "xray1-front-mci1-fs-ce-ws-8619c3-1",
-   "server": "bounded-crammed.video-streams.org",
-   "port": 443,
-   "udp": true,
-   "type": "vless",
-   "uuid": "5db320bf-0092-4871-9062-83f5cd00cbe4",
-   "tls": true,
-   "skip-cert-verify": true,
-   "servername": "bounded-crammed.video-streams.org",
-   "network": "ws",
-   "ws-opts": {
-    "path": "/ws",
-    "headers": {
-     "Host": "bounded-crammed.video-streams.org"
-    }
-   }
-  },
-  {
-   "name": "Kansas_City_via_CDN_1-2",
-   "server": "joyfuller-altruists.quick-cdn.net",
+   "name": "xray2-front-mci1-fs-ce-relay-vlesswscdn1",
+   "server": "guessable-turnpikes.cdn-content.com",
    "port": 443,
    "udp": true,
    "type": "vless",
    "uuid": "7797f4a9-cf0b-4e07-a496-235897575512",
    "tls": true,
    "skip-cert-verify": true,
-   "servername": "joyfuller-altruists.quick-cdn.net",
+   "servername": "guessable-turnpikes.cdn-content.com",
    "network": "ws",
    "ws-opts": {
     "path": "/ws",
     "headers": {
-     "Host": "joyfuller-altruists.quick-cdn.net"
+     "Host": "guessable-turnpikes.cdn-content.com"
     }
    }
   },
@@ -276,7 +87,7 @@
    "port": 443,
    "udp": true,
    "type": "vless",
-   "uuid": "5db320bf-0092-4871-9062-83f5cd00cbe4",
+   "uuid": "7797f4a9-cf0b-4e07-a496-235897575512",
    "tls": true,
    "skip-cert-verify": true,
    "servername": "piracy-android.video-streams.org",
@@ -289,25 +100,25 @@
    }
   },
   {
-   "name": "xray1-front-mci1-fs-ce-relay-vlesswscdn1",
-   "server": "ridding-dreary.video-streams.org",
+   "name": "xray2-front-mci1-fs-ce-relay-vlesswscdn1-1",
+   "server": "guessable-turnpikes.cdn-content.com",
    "port": 443,
    "udp": true,
    "type": "vless",
    "uuid": "5db320bf-0092-4871-9062-83f5cd00cbe4",
    "tls": true,
    "skip-cert-verify": true,
-   "servername": "ridding-dreary.video-streams.org",
+   "servername": "guessable-turnpikes.cdn-content.com",
    "network": "ws",
    "ws-opts": {
     "path": "/ws",
     "headers": {
-     "Host": "ridding-dreary.video-streams.org"
+     "Host": "guessable-turnpikes.cdn-content.com"
     }
    }
   },
   {
-   "name": "xray1-front-mci1-fs-ce-relay-vlesswscdn1-1",
+   "name": "xray1-front-mci1-fs-ce-relay-vlesswscdn1",
    "server": "ridding-dreary.video-streams.org",
    "port": 443,
    "udp": true,
@@ -325,20 +136,56 @@
    }
   },
   {
-   "name": "xray1-front-mci1-fs-ce-ws-0d6f2b-1",
-   "server": "grimness-backlogs.cdn-content.com",
+   "name": "xray1-front-mci1-fs-ce-ws-50cc9d",
+   "server": "ghosts-spasm.quick-cdn.net",
    "port": 443,
    "udp": true,
    "type": "vless",
    "uuid": "7797f4a9-cf0b-4e07-a496-235897575512",
    "tls": true,
    "skip-cert-verify": true,
-   "servername": "grimness-backlogs.cdn-content.com",
+   "servername": "ghosts-spasm.quick-cdn.net",
    "network": "ws",
    "ws-opts": {
     "path": "/ws",
     "headers": {
-     "Host": "grimness-backlogs.cdn-content.com"
+     "Host": "ghosts-spasm.quick-cdn.net"
+    }
+   }
+  },
+  {
+   "name": "xray2-front-mci1-fs-ce-ws-70c921",
+   "server": "minimize-evenness.cdn-content.com",
+   "port": 443,
+   "udp": true,
+   "type": "vless",
+   "uuid": "5db320bf-0092-4871-9062-83f5cd00cbe4",
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "minimize-evenness.cdn-content.com",
+   "network": "ws",
+   "ws-opts": {
+    "path": "/ws",
+    "headers": {
+     "Host": "minimize-evenness.cdn-content.com"
+    }
+   }
+  },
+  {
+   "name": "Kansas_City_via_CDN_1",
+   "server": "guessable-turnpikes.cdn-content.com",
+   "port": 443,
+   "udp": true,
+   "type": "vless",
+   "uuid": "62cd6e5a-f41a-462a-8df9-31ab0ef75e46",
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "guessable-turnpikes.cdn-content.com",
+   "network": "ws",
+   "ws-opts": {
+    "path": "/ws",
+    "headers": {
+     "Host": "guessable-turnpikes.cdn-content.com"
     }
    }
   },
@@ -361,12 +208,12 @@
    }
   },
   {
-   "name": "Kansas_City_via_CDN_2-1",
+   "name": "xray1-front-mci1-fs-ce-relay-vlesswscdn1-1",
    "server": "ridding-dreary.video-streams.org",
    "port": 443,
    "udp": true,
    "type": "vless",
-   "uuid": "a3108d14-1f45-4f82-bb36-e2c41bdab527",
+   "uuid": "5db320bf-0092-4871-9062-83f5cd00cbe4",
    "tls": true,
    "skip-cert-verify": true,
    "servername": "ridding-dreary.video-streams.org",
@@ -375,6 +222,204 @@
     "path": "/ws",
     "headers": {
      "Host": "ridding-dreary.video-streams.org"
+    }
+   }
+  },
+  {
+   "name": "xray1-front-mci1-fs-ce-ws-0d6f2b",
+   "server": "grimness-backlogs.cdn-content.com",
+   "port": 443,
+   "udp": true,
+   "type": "vless",
+   "uuid": "7797f4a9-cf0b-4e07-a496-235897575512",
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "grimness-backlogs.cdn-content.com",
+   "network": "ws",
+   "ws-opts": {
+    "path": "/ws",
+    "headers": {
+     "Host": "grimness-backlogs.cdn-content.com"
+    }
+   }
+  },
+  {
+   "name": "xray1-front-mci1-fs-ce-ws-8619c3",
+   "server": "bounded-crammed.video-streams.org",
+   "port": 443,
+   "udp": true,
+   "type": "vless",
+   "uuid": "7797f4a9-cf0b-4e07-a496-235897575512",
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "bounded-crammed.video-streams.org",
+   "network": "ws",
+   "ws-opts": {
+    "path": "/ws",
+    "headers": {
+     "Host": "bounded-crammed.video-streams.org"
+    }
+   }
+  },
+  {
+   "name": "xray1-front-mci1-fs-ce-ws-0d6f2b-1",
+   "server": "grimness-backlogs.cdn-content.com",
+   "port": 443,
+   "udp": true,
+   "type": "vless",
+   "uuid": "5db320bf-0092-4871-9062-83f5cd00cbe4",
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "grimness-backlogs.cdn-content.com",
+   "network": "ws",
+   "ws-opts": {
+    "path": "/ws",
+    "headers": {
+     "Host": "grimness-backlogs.cdn-content.com"
+    }
+   }
+  },
+  {
+   "name": "xray2-front-mci1-fs-ce-ws-70c921-1",
+   "server": "minimize-evenness.cdn-content.com",
+   "port": 443,
+   "udp": true,
+   "type": "vless",
+   "uuid": "7797f4a9-cf0b-4e07-a496-235897575512",
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "minimize-evenness.cdn-content.com",
+   "network": "ws",
+   "ws-opts": {
+    "path": "/ws",
+    "headers": {
+     "Host": "minimize-evenness.cdn-content.com"
+    }
+   }
+  },
+  {
+   "name": "xray1-front-mci1-fs-ce-ws-50cc9d-1",
+   "server": "ghosts-spasm.quick-cdn.net",
+   "port": 443,
+   "udp": true,
+   "type": "vless",
+   "uuid": "5db320bf-0092-4871-9062-83f5cd00cbe4",
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "ghosts-spasm.quick-cdn.net",
+   "network": "ws",
+   "ws-opts": {
+    "path": "/ws",
+    "headers": {
+     "Host": "ghosts-spasm.quick-cdn.net"
+    }
+   }
+  },
+  {
+   "name": "Kansas_City_via_CDN_2",
+   "server": "fleetest-surfboard.video-streams.org",
+   "port": 443,
+   "udp": true,
+   "type": "vless",
+   "uuid": "62cd6e5a-f41a-462a-8df9-31ab0ef75e46",
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "fleetest-surfboard.video-streams.org",
+   "network": "ws",
+   "ws-opts": {
+    "path": "/ws",
+    "headers": {
+     "Host": "fleetest-surfboard.video-streams.org"
+    }
+   }
+  },
+  {
+   "name": "xray1-front-mci1-fs-ce-ws-8619c3-1",
+   "server": "bounded-crammed.video-streams.org",
+   "port": 443,
+   "udp": true,
+   "type": "vless",
+   "uuid": "5db320bf-0092-4871-9062-83f5cd00cbe4",
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "bounded-crammed.video-streams.org",
+   "network": "ws",
+   "ws-opts": {
+    "path": "/ws",
+    "headers": {
+     "Host": "bounded-crammed.video-streams.org"
+    }
+   }
+  },
+  {
+   "name": "Kansas_City_via_CDN_1-1",
+   "server": "joyfuller-altruists.quick-cdn.net",
+   "port": 443,
+   "udp": true,
+   "type": "vless",
+   "uuid": "7797f4a9-cf0b-4e07-a496-235897575512",
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "joyfuller-altruists.quick-cdn.net",
+   "network": "ws",
+   "ws-opts": {
+    "path": "/ws",
+    "headers": {
+     "Host": "joyfuller-altruists.quick-cdn.net"
+    }
+   }
+  },
+  {
+   "name": "US_-_zhuhai.uk_05",
+   "server": "151.101.1.242",
+   "port": 443,
+   "udp": true,
+   "type": "vless",
+   "uuid": "9b733a43-cf91-4ba0-bd76-6ca8b42e827a",
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "piracy-android.video-streams.org",
+   "network": "ws",
+   "ws-opts": {
+    "path": "/ws",
+    "headers": {
+     "Host": "piracy-android.video-streams.org"
+    }
+   }
+  },
+  {
+   "name": "GB_VLESS-01_free-nodes",
+   "server": "177.202.71.170",
+   "port": 443,
+   "udp": true,
+   "type": "vless",
+   "uuid": "06285b43-b428-4512-9e49-715154406d4a",
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "plcdn-a1.msemse.ru",
+   "reality-opts": {
+    "public-key": "0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA",
+    "short-id": "58b281371fb21d07"
+   },
+   "client-fingerprint": "firefox",
+   "flow": "xtls-rprx-vision",
+   "network": "tcp"
+  },
+  {
+   "name": "GB_VLESS-04_free-nodes",
+   "server": "201.24.113.15",
+   "port": 7443,
+   "udp": true,
+   "type": "vless",
+   "uuid": "69d4ab17-6127-4dd2-a5da-b583f29c1993",
+   "tls": true,
+   "skip-cert-verify": true,
+   "servername": "rockdash113.argonaft2.online",
+   "network": "ws",
+   "ws-opts": {
+    "path": "/api",
+    "headers": {
+     "Host": "rockdash113.argonaft2.online"
     }
    }
   },
@@ -402,27 +447,30 @@
    "name": "自动选择",
    "type": "url-test",
    "proxies": [
-    "xray2-front-mci1-fs-ce-relay-vlesswscdn1",
-    "xray1-front-mci1-fs-ce-ws-50cc9d",
-    "Kansas_City_via_CDN_1",
-    "xray2-front-mci1-fs-ce-ws-70c921",
-    "xray2-front-mci1-fs-ce-relay-vlesswscdn1-1",
-    "xray1-front-mci1-fs-ce-ws-50cc9d-1",
+    "🇺🇸US_27_4.0MB/s",
+    "DE_-_zhuhai.uk_01",
     "xray2-front-mci1-fs-ce-ws-a3ee50",
-    "xray1-front-mci1-fs-ce-ws-8619c3",
-    "Kansas_City_via_CDN_2",
-    "xray2-front-mci1-fs-ce-ws-70c921-1",
-    "xray1-front-mci1-fs-ce-ws-0d6f2b",
-    "Kansas_City_via_CDN_1-1",
     "xray2-front-mci1-fs-ce-ws-923d07",
-    "xray1-front-mci1-fs-ce-ws-8619c3-1",
-    "Kansas_City_via_CDN_1-2",
+    "xray2-front-mci1-fs-ce-relay-vlesswscdn1",
     "xray2-front-mci1-fs-ce-ws-a3ee50-1",
+    "xray2-front-mci1-fs-ce-relay-vlesswscdn1-1",
     "xray1-front-mci1-fs-ce-relay-vlesswscdn1",
-    "xray1-front-mci1-fs-ce-relay-vlesswscdn1-1",
-    "xray1-front-mci1-fs-ce-ws-0d6f2b-1",
+    "xray1-front-mci1-fs-ce-ws-50cc9d",
+    "xray2-front-mci1-fs-ce-ws-70c921",
+    "Kansas_City_via_CDN_1",
     "xray2-front-mci1-fs-ce-ws-923d07-1",
-    "Kansas_City_via_CDN_2-1",
+    "xray1-front-mci1-fs-ce-relay-vlesswscdn1-1",
+    "xray1-front-mci1-fs-ce-ws-0d6f2b",
+    "xray1-front-mci1-fs-ce-ws-8619c3",
+    "xray1-front-mci1-fs-ce-ws-0d6f2b-1",
+    "xray2-front-mci1-fs-ce-ws-70c921-1",
+    "xray1-front-mci1-fs-ce-ws-50cc9d-1",
+    "Kansas_City_via_CDN_2",
+    "xray1-front-mci1-fs-ce-ws-8619c3-1",
+    "Kansas_City_via_CDN_1-1",
+    "US_-_zhuhai.uk_05",
+    "GB_VLESS-01_free-nodes",
+    "GB_VLESS-04_free-nodes",
     "美国+V2CROSS.COM"
    ],
    "url": "https://www.gstatic.com/generate_204",
